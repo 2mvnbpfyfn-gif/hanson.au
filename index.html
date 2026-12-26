@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>hanson.au｜澳洲代购</title>
+<meta name="description" content="Hanson 悉尼现场采购澳洲保健品，空运马来西亚。Healthy Haniel 等 1,247 款产品，WhatsApp 下单。">
+<link rel="icon" href="t/hanson_s.jpg">
+<link rel="apple-touch-icon" href="t/hanson_s.jpg">
+<style>
+:root{color-scheme:light;
+--bg:#f7f2e8;--card:#fffdfa;--img:#ffffff;
+--ink:#172634;--soft:#687581;--line:#e4dbc9;
+--navy:#08253f;--navy2:#17466b;--gold:#d6ae55;--goldtxt:#a77e2d;--strip:#ecd9a6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;font-weight:800}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.strip{background:var(--strip);color:#3b2f12;text-align:center;font-size:13px;font-weight:600;padding:7px 12px}
+header{position:sticky;top:0;z-index:4;background:var(--navy);color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.bar1{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mono{width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:18px;border:2px solid #f3dfae;flex:none}
+.logo b{display:block;font-size:16px;line-height:1.2}
+.logo small{display:block;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.08em}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{text-decoration:none;color:#dfe7f1}
+nav a:hover{color:#fff}
+.acts{margin-left:auto;display:flex;gap:8px}
+.hbtn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:12px;min-height:42px;padding:0 13px;font-weight:700;font-size:15px}
+.hbtn i{font-style:normal;background:var(--gold);color:var(--navy);border-radius:999px;padding:0 7px;margin-left:6px;font-size:13px}
+.hbtn[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+@media(max-width:760px){nav{display:none}.logo b{font-size:14px}.hbtn{padding:0 10px;font-size:14px}}
+.hero{margin:22px auto 0;background:linear-gradient(128deg,var(--navy),var(--navy2));color:#fff;border-radius:26px;padding:clamp(24px,5vw,46px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;box-shadow:0 18px 40px rgba(15,42,69,.18)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,6vw,54px);margin:10px 0 14px;font-weight:900}
+.hero p{color:#d6e0ec;margin:0 0 20px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.cta .g{background:var(--gold);color:var(--navy)}
+.cta .o{border:1px solid rgba(255,255,255,.4)}
+.side{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:20px}
+.side .who{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.side .who .mono{width:56px;height:56px;font-size:24px}
+.side h2{font-size:19px}.side .who p{margin:2px 0 0;color:#c9d5e3;font-size:14px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tiles div{background:rgba(255,255,255,.08);border-radius:12px;padding:9px 11px;font-size:14px;font-weight:600}
+.tiles span{display:block;color:var(--gold);font-size:12px;font-weight:500}
+section{margin-top:44px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 20px;margin-bottom:16px}
+.sh h2{font-size:clamp(26px,4vw,36px)}
+.sh p{margin:0;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.steps article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold);margin-bottom:10px}
+.steps h3{font-size:17px}.steps p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.search{flex:1 1 320px;position:relative}
+.search input{width:100%;min-height:48px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:0 14px 0 40px;font-size:16px}
+.search:before{content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-52%);color:var(--soft);font-size:18px}
+.filters label{font-size:15px;color:var(--soft)}
+.filters select{min-height:46px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:0 12px;font-size:16px}
+.count{margin-left:auto;color:var(--soft);font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 16px;font-weight:600;font-size:14px}
+.chips button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.body{padding:10px 9px 10px}.card h3{font-size:15px}.price{font-size:18px}.desc{font-size:12px}.btns{grid-template-columns:1fr}.btns .det{display:none}.row{flex-wrap:wrap}.row select{font-size:14px;min-height:38px}.fav{width:32px;height:32px;font-size:15px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pic{background:var(--img);aspect-ratio:1;display:grid;place-items:center;position:relative;border-bottom:1px solid var(--line)}
+.pic svg{height:140px;width:auto}
+.spr{background-color:#fff;background-repeat:no-repeat;background-size:400% 400%}
+.pic .spr{width:100%;height:100%}
+.zh{color:var(--soft);font-size:14px;margin:-4px 0 0}
+.desc{color:var(--soft);font-size:14px;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wt{color:var(--soft);font-size:13px;flex:none}
+.east{color:#b4441f;font-size:13px;margin:0}
+.dimg{width:min(100%,260px);aspect-ratio:1;margin:0 auto 10px;border-radius:14px}
+.dtxt h3{font-size:15px;margin:12px 0 2px}.dtxt p{margin:0;color:var(--soft);font-size:15px}
+.fav{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:17px;line-height:1}
+.fav[aria-pressed=true]{color:#c0392b}
+.body{padding:14px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.brand{color:var(--goldtxt);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.card h3{font-size:17px;font-weight:700;color:var(--navy);line-height:1.25}
+.row{display:flex;gap:8px;align-items:center;margin-top:auto}
+.row select{flex:1;min-height:42px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 8px;font-size:16px}
+.price{font-size:22px;font-weight:800}
+.price small{font-size:13px;color:var(--soft);font-weight:500}
+.btns{display:grid;grid-template-columns:auto 1fr;gap:8px}
+.btns button{min-height:44px;border-radius:10px;font-weight:700;font-size:14px;padding:0 12px}
+.det{border:1px solid var(--navy);background:transparent}
+.add{border:0;background:var(--navy);color:#fff}
+.pager{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:20px 0 0}
+.pager button{min-width:42px;height:42px;border:1px solid var(--line);background:var(--card);border-radius:10px;font-weight:700}
+.pager button[aria-current=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pager span{align-self:center;color:var(--soft)}
+.empty{color:var(--soft);padding:24px 0}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.info b{display:block}.info p{margin:4px 0 0;color:var(--soft);font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 16px;margin-bottom:8px}
+summary{min-height:52px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+details p{margin:0 0 14px;color:var(--soft)}
+footer{margin-top:48px;background:var(--navy);color:#d6e0ec;padding:26px 0 110px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+footer b{color:#fff;font-size:16px}
+footer p{margin:4px 0 0}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--navy);color:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none}
+.cartbar.on{display:block}
+.cartbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0}
+.cartbar button{background:var(--gold);color:var(--navy);border:0;border-radius:12px;min-height:46px;padding:0 18px;font-weight:800}
+.sheet{position:fixed;inset:0;z-index:6;background:rgba(8,16,28,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.panel{background:var(--bg);width:100%;max-width:560px;max-height:90vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.ph h2{font-size:22px}
+.x{border:0;background:var(--line);border-radius:999px;width:44px;height:44px;font-size:20px;flex:none}
+.line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.line .n{font-weight:600}.line .s{color:var(--soft);font-size:14px}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border:1px solid var(--line);background:var(--card);border-radius:10px}
+.sum{display:grid;gap:4px;margin:14px 0;font-size:15px}
+.sum div{display:flex;justify-content:space-between;gap:10px}
+.sum .big{font-size:20px;font-weight:800}
+.note{color:var(--soft);font-size:13px;margin:6px 0 14px}
+.panel label{display:block;font-size:14px;margin:10px 0 4px}
+.panel input,.panel select{width:100%;min-height:46px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:0 12px;font-size:16px}
+.wa{display:block;text-align:center;text-decoration:none;background:#1f8f4e;color:#fff;border-radius:14px;padding:14px;font-weight:800;margin-top:16px}
+.spec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.spec button{border:0;background:var(--navy);color:#fff;border-radius:10px;min-height:40px;padding:0 12px;font-weight:700;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* aligned with the old site's own CSS */
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",Arial,sans-serif;line-height:1.5}
+h1,h2,h3,.card h3{font-weight:600}
+.strip{background:#ead7a5;color:#453817}
+header{background:rgba(8,37,63,.97)}
+.hero{border-radius:28px;padding:40px;box-shadow:0 15px 42px rgba(8,37,63,.11)}
+.hero h1{font-weight:600}
+.card{border-radius:19px}
+.card:hover{box-shadow:0 15px 42px rgba(8,37,63,.11)}
+.body{padding:14px}
+.brand{font-size:11px;letter-spacing:.1em;font-weight:650}
+.zh{font-size:12px;margin:0}
+.desc{font-size:13px;color:#3f505e}
+.row select{background:#fff;font-size:13px;border-radius:10px}
+.wt{font-size:12px}
+.btns{grid-template-columns:.8fr 1.2fr;gap:7px}
+.btns button{border-radius:11px;font-size:13px;font-weight:600;border:1px solid var(--navy)}
+.det{background:#fff;color:var(--navy)}
+.chips button{color:var(--navy);padding:0 14px}
+.search{max-width:620px}.search input{height:50px;border-radius:15px}
+.pager button{width:40px;min-width:40px;height:40px;border-radius:11px;font-weight:600;color:var(--navy)}
+.pager button[aria-current=true]{color:#fff}
+.info{background:var(--card);border:1px solid var(--line);border-radius:21px;padding:23px;gap:18px}
+.info div{background:none;border:0;padding:0}.info b{color:var(--navy)}.info p{font-size:13px}
+#faq details{margin:0}
+.faqs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+details summary{color:var(--navy);font-weight:600}
+@media(max-width:680px){.hero{padding:22px;border-radius:20px;gap:20px}.hero h1{font-size:34px}.hero p{font-size:14px}.cta{display:grid;grid-template-columns:1fr 1fr}.cta a{justify-content:center}.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.steps article{min-width:235px;scroll-snap-align:start}.body{padding:11px}.card h3{font-size:15px}.zh{font-size:11px}.desc{font-size:12px}.row{display:block}.row select{width:100%}.wt{display:block;margin-top:4px}.btns{grid-template-columns:1fr}.faqs{grid-template-columns:1fr}.count{display:none}}
+/* quieter, boutique finish */
+.hero{background:var(--navy);box-shadow:none;border-radius:22px}
+.side{background:transparent;border-color:rgba(255,255,255,.16)}
+.tiles div{background:transparent;border:1px solid rgba(255,255,255,.14)}
+.card{border-radius:14px;box-shadow:none}
+.card:hover{box-shadow:none;border-color:#cdbf9f}
+.pic{border-bottom:1px solid var(--line)}
+.price{border-top:1px solid var(--line);padding-top:8px;font-weight:700;letter-spacing:-.01em;color:var(--navy)}
+.price small{font-weight:400}
+.sh h2,.hero h1{letter-spacing:-.01em}
+.steps article{border-radius:14px;background:transparent}
+.steps b{background:transparent;border:1px solid var(--gold);color:var(--goldtxt);font-weight:600}
+.info{border-radius:14px}
+.info b{font-weight:600}
+details{border-radius:12px}
+.chips button{border-radius:8px}
+.chips button[aria-pressed=true]{background:var(--navy)}
+header{box-shadow:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.mono img{width:100%;height:100%;object-fit:cover;border-radius:50%}.mono{overflow:hidden}
+.media{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.mcard video,.vslot{display:block;width:100%;aspect-ratio:9/14;object-fit:cover;background:#101820}
+.vslot{display:grid;place-content:center;justify-items:center;gap:12px;background:var(--navy);color:#cfd9e4}
+.play{width:54px;height:54px;border:1px solid rgba(255,255,255,.45);border-radius:50%;position:relative}
+.play:after{content:"";position:absolute;left:21px;top:16px;border-left:16px solid #d6ae55;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.vslot small{font-size:13px}
+.mcopy{padding:12px 14px 14px}.mcopy b{display:block;color:var(--navy);font-size:15px;font-weight:600}.mcopy span{display:block;color:var(--soft);font-size:12px;margin-top:2px}
+.flag{position:absolute;left:10px;top:10px;z-index:2;background:rgba(8,37,63,.88);color:#fff;border-radius:99px;padding:4px 9px;font-size:11px}
+@media(max-width:900px){.media{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.mcard{min-width:62%;scroll-snap-align:start}}
+@media(max-width:680px){.mcard{min-width:78%}.mcard video,.vslot{aspect-ratio:9/13}}
+/* fusion: old-site structure + swipe rows, bigger type, sharper corners */
+.hero h1{font-size:clamp(38px,7vw,64px);font-weight:700;letter-spacing:-.02em;line-height:1.05}
+.sh h2{font-size:clamp(26px,4.4vw,40px);font-weight:700;letter-spacing:-.015em}
+.shelf{margin-top:30px}.shelf .sh{margin-bottom:10px;align-items:center}
+.shelf h2{font-size:clamp(21px,3.4vw,28px)!important}
+.all{border:0;background:none;color:var(--goldtxt);font-weight:700;font-size:14px;min-height:40px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.tile{flex:none;width:190px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+.tile .tp{aspect-ratio:1;overflow:hidden;background:#fff;border:1px solid #ebe3d2;position:relative}
+.tile .tp .spr{width:100%;height:100%}
+.tile .tb{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--goldtxt);font-weight:700}
+.tile .tn{font-size:15px;font-weight:600;color:var(--navy);line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.tile .tr{display:flex;justify-content:space-between;align-items:center;gap:6px}.tile .tr b{font-size:17px;color:var(--navy)}
+.tile .ta{border:0;background:var(--navy);color:#fff;width:36px;height:36px;font-size:20px;line-height:1;flex:none}
+.media{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none}.media::-webkit-scrollbar{display:none}
+.mcard{flex:none;width:260px;min-width:0!important;scroll-snap-align:start}
+.hero,.side,.tiles div,.card,.mcard,.steps article,.info,details,.search input,.filters select,.row select,.btns button,.pager button,.cta a,.hbtn,.panel,.spec button,.wa,.cartbar button,.qty button,.tile .tp,.ta{border-radius:4px!important}
+.chips button{border-radius:4px}
+.card .pic{background:#fff}.card{background:var(--card)}
+@media(max-width:680px){.tile{width:44vw}.mcard{width:66vw}.hero h1{font-size:40px}}
+/* fusion: big promo cover carousel (swap pictures in SLIDES) */
+.promo{margin:18px -16px 0;position:relative}
+@media(min-width:1212px){.promo{margin:18px 0 0}}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:420px;background:var(--sbg);color:var(--sfg)}
+.slide .sc{padding:clamp(24px,5vw,56px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.slide .sk{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--sac)}
+.slide h2{font-size:clamp(34px,6vw,64px);font-weight:800;letter-spacing:-.025em;line-height:1}
+.slide p{margin:0;font-size:16px;opacity:.85;max-width:28em}
+.slide .go{align-self:flex-start;margin-top:8px;border:0;background:var(--sac);color:var(--sbtn);min-height:48px;padding:0 22px;font-weight:700;font-size:15px;border-radius:2px}
+.slide .sv{background:#fff;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;padding:18px;gap:8px}
+.slide .sv .spr{width:100%;aspect-ratio:1}
+.slide .sv.photo{display:block;padding:0;background-size:cover;background-position:center}
+.pctl{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:10px}
+.pbtn{width:40px;height:40px;border:1px solid var(--line);background:var(--card);font-size:22px;line-height:1;border-radius:2px}
+.dots{display:flex;gap:6px}.dots button{width:22px;height:3px;border:0;background:#d8cfbd;padding:0}.dots button[aria-current=true]{background:var(--navy)}
+@media(max-width:760px){.slide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 240px;min-height:0}.slide .sv{grid-row:2}}
+/* fusion mono: white, black text, gold only on prices + main buttons */
+:root{--bg:#ffffff;--card:#ffffff;--img:#ffffff;--ink:#111111;--soft:#6b6b6b;--line:#e8e8e8;--navy:#111111;--navy2:#111111;--goldtxt:#8a8a8a;--strip:#f4f4f4}
+.strip{background:#f4f4f4;color:#444;border-bottom:1px solid #e8e8e8}
+header{background:#fff!important;color:#111;border-bottom:1px solid #e8e8e8}
+nav a{color:#333}nav a:hover{color:#000}
+.logo small{color:#8a8a8a}
+.mono{border-color:#e8e8e8;background:#f4f4f4;color:#111}
+.hbtn{background:#fff;border-color:#dcdcdc;color:#111}.hbtn i{background:#c9a24a;color:#111}.hbtn[aria-pressed=true]{background:#111;color:#fff}
+.hero{background:#f4f4f4!important;color:#111}.hero p{color:#444}.eyebrow{color:#8a8a8a}
+.side{border-color:#e2e2e2}.side .who p{color:#666}.tiles div{border-color:#e2e2e2}.tiles span{color:#8a8a8a}
+.cta .g{background:#c9a24a;color:#111}.cta .o{border-color:#111;color:#111}
+.brand,.tile .tb{color:#8a8a8a}
+.price,.tile .tr b{color:#9a7426}
+.add,.tile .ta,.spec button{background:#c9a24a!important;color:#111!important;border-color:#c9a24a!important}
+.det{background:#fff;color:#111;border-color:#111!important}
+.card h3,.tile .tn,.mcopy b,.info b,details summary{color:#111}
+.steps b{background:#fff;border:1px solid #111;color:#111}
+.chips button{color:#333}.chips button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+.pager button{color:#111}.pager button[aria-current=true]{background:#111;border-color:#111;color:#fff}
+.all{color:#111;text-decoration:underline;text-underline-offset:3px}
+.flag{background:rgba(17,17,17,.85)}.vslot{background:#1a1a1a}
+.slide .sk{color:#777}.slide .sv{background:#fff}
+.dots button{background:#d6d6d6}.dots button[aria-current=true]{background:#111}
+.tile .tp,.card .pic{border-color:#eeeeee}
+#records,#faq{background:#fafafa;margin-left:-16px;margin-right:-16px;padding:24px 16px}
+footer{background:#111}
+.cartbar{background:#111}.cartbar button{background:#c9a24a;color:#111}
+.east{color:#9a3b1b}
+/* single 4:3 cover header (swap cover.jpg for seasonal pictures) */
+.cover{position:relative;margin:16px auto 0;max-width:1100px;aspect-ratio:4/3;max-height:620px;width:100%;background:#efe9df url(cover.jpg) center/cover no-repeat;overflow:hidden}
+@media(min-width:900px){.cover{aspect-ratio:auto;height:min(620px,56vw)}}
+.ct{position:absolute;inset:0;padding:clamp(18px,4.5vw,56px);display:flex;flex-direction:column;justify-content:center;gap:10px;max-width:56%}
+.cbadge{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.cbadge img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #c9a24a}
+.cbadge b{display:block;font-size:14px;color:#111;font-weight:700}.cbadge small{display:block;font-size:12px;color:#6b6b6b}
+.ck{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#9a7426;font-weight:700}
+.cover h1{font-size:clamp(34px,6.4vw,72px);line-height:1;font-weight:800;letter-spacing:-.03em;color:#111;margin:0}
+.cover h1 em{display:block;font-style:italic;font-weight:400;font-family:Georgia,"Times New Roman",serif;font-size:.5em;letter-spacing:0;color:#9a7426;margin-top:8px}
+.cover p{margin:0;color:#444;font-size:clamp(13px,1.6vw,17px);max-width:24em}
+.cbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.cbtns a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-weight:700;font-size:14px;text-decoration:none;border-radius:2px}
+.cbtns .g{background:#c9a24a;color:#111}.cbtns .o{border:1px solid #111;color:#111}
+.facts{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid #e8e8e8}
+.facts span{padding:12px 14px;font-size:14px;font-weight:600;border-right:1px solid #e8e8e8}.facts span:last-child{border-right:0}
+.facts i{display:block;font-style:normal;font-size:11px;color:#8a8a8a;font-weight:500;letter-spacing:.04em}
+@media(max-width:680px){.ct{max-width:62%;gap:6px}.cbadge img{width:32px;height:32px}.cbadge small{display:none}.cbadge b{font-size:12px}.cover p{display:none}.cbtns a{min-height:38px;padding:0 12px;font-size:13px}.cbtns .o{display:none}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts span:nth-child(2){border-right:0}.facts span:nth-child(-n+2){border-bottom:1px solid #e8e8e8}}
+/* two views: 首页 / 产品目录 */
+nav a[aria-current]{color:#111;font-weight:700;box-shadow:inset 0 -2px 0 #c9a24a}
+.tabs{display:none;position:sticky;top:66px;z-index:3;background:#fff;border-bottom:1px solid #e8e8e8}
+.tabs a{flex:1;text-align:center;padding:11px 0;font-weight:600;color:#6b6b6b;text-decoration:none;font-size:15px}
+.tabs a[aria-current]{color:#111;box-shadow:inset 0 -2px 0 #c9a24a}
+@media(max-width:760px){.tabs{display:flex}}
+#vCat #catalog{margin-top:24px}
+/* smaller swipe rows + swipe hint */
+.railw{position:relative}
+.railw:after{content:"";position:absolute;top:0;right:0;bottom:10px;width:44px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff);pointer-events:none;transition:opacity .3s}
+.railw.end:after{opacity:0}
+.rail{gap:10px}
+.tile{width:150px;gap:4px}
+.tile .tn{font-size:13px;min-height:2.5em}
+.tile .tb{font-size:10px}
+.tile .tr b{font-size:14px}
+.tile .ta{width:30px;height:30px;font-size:17px}
+.hint{position:absolute;right:6px;top:-30px;font-size:12px;color:#6b6b6b;display:flex;align-items:center;gap:4px;transition:opacity .3s}
+.hint b{color:#9a7426;display:inline-block;animation:nudge 1.4s ease-in-out infinite}
+.railw.moved .hint{opacity:0}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@media(prefers-reduced-motion:reduce){.hint b{animation:none}}
+.shelf .sh{padding-right:110px;position:relative}
+.shelf .sh .all{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+.shelf .railw .hint{top:auto;bottom:-14px}
+@media(max-width:680px){.tile{width:38vw}.tile .tn{font-size:12.5px}}
+[data-det]{cursor:pointer}
+
+/* detail sheet v2: one size picker, clear sections */
+#detail .panel{position:relative;padding:16px 16px calc(14px + env(safe-area-inset-bottom));background:#fff}
+.dx{position:absolute;top:10px;right:10px;width:36px;height:36px;font-size:18px;background:#f2f2f2}
+.dtop{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:start;padding-right:36px}
+#dPic .dimg{width:112px;margin:0;border:1px solid #eee;border-radius:4px;background-color:#fff}
+.dhd .brand{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a8a}
+.dhd h2{font-size:17px;line-height:1.3;margin:3px 0 4px}
+.dzh{font-size:13px;color:#555;margin:0 0 6px}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#9a3b1b;border:1px solid #e3c2b5;background:#fbf3ef;padding:2px 7px;border-radius:3px}
+.dbuy{margin:14px 0 4px;padding:12px 0 14px;border-top:1px solid #eee;border-bottom:1px solid #eee}
+.dlab{font-size:12px;color:#8a8a8a;margin-bottom:7px}
+.dchips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1px solid #d9d9d9;background:#fff;color:#111;border-radius:4px;min-height:36px;padding:0 13px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;cursor:pointer}
+.chip.on{border-color:#111;box-shadow:inset 0 0 0 1px #111}
+.chip.solo{cursor:default}
+.dprice{display:flex;align-items:baseline;gap:10px;margin:12px 0 10px}
+.dprice b{font-size:24px;color:#9a7426;letter-spacing:-.01em}
+.dprice span{font-size:12px;color:#8a8a8a}
+.dact{display:grid;grid-template-columns:auto 1fr;gap:10px}
+.dq{display:flex;align-items:center;border:1px solid #d9d9d9;border-radius:4px}
+.dq button{border:0;background:none;width:38px;height:44px;font-size:18px;cursor:pointer}
+.dq span{min-width:22px;text-align:center;font-weight:700}
+.dadd{border:0;background:#c9a24a;color:#111;font-weight:800;font-size:15px;border-radius:4px;min-height:46px;cursor:pointer}
+.dsecs{margin-top:2px}
+.dsec{padding:12px 0;border-bottom:1px solid #f0f0f0}
+.dsec h3{font-size:12px;font-weight:800;letter-spacing:.06em;color:#111;margin:0 0 5px;display:flex;align-items:center;gap:8px}
+.dsec h3:before{content:"";width:3px;height:12px;background:#c9a24a}
+.dsec p{margin:0;font-size:14px;line-height:1.6;color:#444}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.clamp.open{display:block}
+.more{border:0;background:none;padding:4px 0 0;font-size:13px;font-weight:700;color:#9a7426;cursor:pointer}
+.dsec.warn{border:0;background:#f7f6f3;padding:11px 12px;margin-top:12px;border-radius:4px}
+.dsec.warn h3:before{background:#9a3b1b}
+#detail .note{font-size:12px;margin:12px 0 0;color:#8a8a8a}
+@media(max-width:680px){.dtop{grid-template-columns:96px 1fr;gap:12px}#dPic .dimg{width:96px}.dhd h2{font-size:16px}}
+
+/* 封面轮播 12:6 */
+.hero2{position:relative;max-width:1100px;margin:16px auto 0}
+.hs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.hs::-webkit-scrollbar{display:none}
+.hs .cover{flex:0 0 100%;margin:0;max-width:none;aspect-ratio:2/1;height:auto;max-height:none;scroll-snap-align:start;background-color:#f3efe8;background-size:cover;background-position:center}
+.hs .ct{max-width:52%;gap:8px}
+.hs .cover h1,.hs .cover h2{font-size:clamp(24px,5.4vw,60px);line-height:1;font-weight:800;letter-spacing:-.03em;color:#111;margin:0}
+.hs .cover h2 em,.hs .cover h1 em{display:block;font-style:italic;font-weight:400;font-family:Georgia,"Times New Roman",serif;font-size:.42em;letter-spacing:0;color:#9a7426;margin-top:8px}
+.cbtns button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-weight:700;font-size:14px;border:0;border-radius:2px;background:#c9a24a;color:#111;cursor:pointer}
+.harr{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.85);font-size:24px;line-height:1;color:#111;cursor:pointer}
+.harr.l{left:12px}.harr.r{right:12px}
+.hdots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px}
+.hdots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.22);cursor:pointer;transition:width .2s}
+.hdots button[aria-current]{width:20px;border-radius:4px;background:#111}
+@media(max-width:680px){.hero2{margin-top:10px}.harr{display:none}.hs .ct{max-width:60%;gap:5px;padding:14px 16px}.hs .cbadge{display:none}.hs .ck{font-size:10px;letter-spacing:.12em}.hs .cover h2 em,.hs .cover h1 em{margin-top:5px;font-size:.5em}.hs .cover p{display:none}.hs .cbtns{margin-top:4px}.hs .cbtns a,.hs .cbtns button{min-height:32px;padding:0 11px;font-size:12px}.hs .cbtns .o{display:none}.hdots{bottom:7px}.hdots button{width:6px;height:6px}.hdots button[aria-current]{width:16px}}
+
+/* Uniqlo 式下拉分类 + 目录文字标签 */
+nav a .car,.tabs a .car{font-size:10px;margin-left:2px;display:inline-block;transition:transform .2s}
+[data-dd][aria-expanded=true] .car{transform:rotate(180deg)}
+.ddm{position:fixed;left:0;right:0;z-index:5;background:#fff;border-top:1px solid #eee;border-bottom:1px solid #e5e5e5;box-shadow:0 18px 30px rgba(0,0,0,.06)}
+.ddin{max-width:1100px;margin:0 auto;padding:18px 20px 22px;display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:40px}
+.ddh{font-size:11px;letter-spacing:.12em;color:#8a8a8a;margin-bottom:6px}
+.ddm button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 0;font-size:15px;color:#111;cursor:pointer;border-bottom:1px solid #f2f2f2}
+.ddm button:hover{color:#9a7426}
+@media(max-width:680px){.ddin{grid-template-columns:1fr 1fr;gap:20px;padding:14px 16px 18px}.ddm button{font-size:14px;padding:10px 0}}
+#catalog .filters{display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:0;background:none;padding:0;margin:6px 0 4px}
+#catalog .search{flex:1 1 280px}
+#catalog .search input{width:100%;border:0!important;border-bottom:1px solid #d9d9d9!important;border-radius:0!important;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23888' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") no-repeat 0 50%!important;padding:10px 0 10px 26px!important;min-height:0!important;font-size:15px;box-shadow:none!important}
+#catalog .search input:focus{outline:0;border-bottom-color:#111!important}
+#catalog .filters label{font-size:12px;color:#8a8a8a}
+#catalog .filters select{border:0!important;border-bottom:1px solid #d9d9d9!important;border-radius:0!important;background-color:transparent!important;padding:8px 18px 8px 0;min-height:0;font-size:14px;box-shadow:none!important}
+.ctabs{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid #e8e8e8;margin:10px 0 16px;padding:0 2px}
+.ctabs::-webkit-scrollbar{display:none}
+.ctabs button{flex:none;border:0;background:none;padding:12px 0 10px;font-size:14px;color:#6b6b6b;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;border-radius:0!important;white-space:nowrap}
+.ctabs button[aria-selected=true]{color:#111;font-weight:700;border-bottom-color:#c9a24a}
+@media(max-width:680px){.ctabs{gap:18px;margin:6px -14px 12px;padding:0 14px}#catalog .filters{gap:10px}#catalog .filters label{display:none}#catalog .filters select{flex:1}}
+
+/* 三条杠菜单 + 放大镜搜索 */
+.ibtn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:0;background:none;color:#111;cursor:pointer;border-radius:4px;flex:none}
+.ibtn:hover,.ibtn[aria-expanded=true]{background:#f2f2f2}
+.acts{display:flex;align-items:center;gap:6px}
+.ddin{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ddg{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+@media(max-width:680px){.ddin{grid-template-columns:1fr;gap:14px}.ddg{column-gap:16px}}
+.sbar{position:fixed;left:0;right:0;z-index:5;background:#fff;border-bottom:1px solid #e5e5e5;box-shadow:0 12px 24px rgba(0,0,0,.05)}
+.sin{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;color:#888}
+.sin input{flex:1;border:0;outline:0;font-size:16px;padding:8px 0;background:none;color:#111}
+.sin button{border:0;background:#f2f2f2;width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;color:#111}
+#catalog .filters{gap:8px;margin:4px 0 0}
+.fchip{border:1px solid #111;background:#fff;color:#111;font-size:13px;padding:5px 10px;border-radius:3px;cursor:pointer;margin-right:6px}
+@media(max-width:760px){#favBtn{display:none}.ibtn{width:38px;height:38px}.acts{gap:2px}}
+
+/* 卡片底部（价格/规格/按钮）对齐 */
+.grid{align-items:stretch}.card{height:100%}.body{flex:1}
+.cfoot{margin-top:auto;display:flex;flex-direction:column;gap:8px;padding-top:6px}
+.rail{align-items:stretch}.tile .tr{margin-top:auto}
+
+.ddm{max-height:calc(100vh - 120px);max-height:calc(100dvh - 120px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.ddm button small{float:right;color:#aaa;font-size:12px;margin-left:6px}
+
+.strip{font-size:11px!important;font-weight:500!important;padding:4px 10px!important;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .ss{display:none}
+@media(max-width:680px){.strip{font-size:10.5px!important;padding:3px 8px!important}.strip .sl{display:none}.strip .ss{display:inline}}
+
+/* CW 式分页、适中产品图、满版封面、购物车图标 */
+.pager{display:block!important;margin:26px 0 6px;text-align:center}
+.pg-nums{display:flex;justify-content:center;align-items:center;gap:4px;flex-wrap:wrap}
+.pager .pg-nums button{min-width:40px;width:auto;height:40px;border:1px solid transparent!important;background:none!important;color:#111!important;font-size:16px;font-weight:700;border-radius:6px!important;padding:0 6px;cursor:pointer}
+.pager .pg-nums button[aria-current=true]{border-color:#111!important;color:#111!important;background:#fff!important}
+.pg-gap{min-width:28px;color:#888;letter-spacing:2px}
+.pg-nav{display:flex;justify-content:center;gap:44px;margin-top:12px}
+.pager .pg-nav button{border:0!important;background:none!important;font-size:14px;font-weight:800;letter-spacing:.06em;color:#111!important;padding:8px 4px;cursor:pointer;width:auto;height:auto;min-width:0}
+.pager .pg-nav button:disabled{color:#bbb!important;cursor:default}
+.pic{background:#fff!important}
+.pic .spr{width:68%!important;height:68%!important}
+.tile .tp{background:#fff}.tile .tp .spr{width:82%!important;height:82%!important;margin:9%}
+body{overflow-x:hidden}
+.hero2{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+.hs .cover{max-height:600px}
+@media(min-width:1200px){.hs .cover{aspect-ratio:auto;height:600px}.hs .ct{max-width:560px;padding-left:calc(50vw - 550px)}}
+.cartb{position:relative}
+.cartb i{position:absolute;top:2px;right:0;min-width:17px;height:17px;line-height:17px;border-radius:9px;background:#c9a24a;color:#111;font-style:normal;font-size:11px;font-weight:800;text-align:center;padding:0 4px}
+.hs .cover:nth-child(1){background-color:rgb(246, 242, 235)}.hs .cover:nth-child(2){background-color:rgb(244, 241, 236)}.hs .cover:nth-child(3){background-color:rgb(236, 242, 246)}.hs .cover:nth-child(4){background-color:rgb(247, 239, 237)}.hs .cover:nth-child(5){background-color:rgb(239, 244, 239)}.hs .cover:nth-child(6){background-color:rgb(240, 239, 247)}.hs .cover:nth-child(7){background-color:rgb(245, 243, 237)}.hs .cover:nth-child(8){background-color:rgb(247, 244, 234)}
+@media(min-width:1200px){.hs .cover{background-size:contain;background-position:right center}}
+
+/* 封面上方不留白 */
+.hero2{margin-top:0!important}
+#vHome{padding-top:0!important;margin-top:0!important}
+
+/* 面包屑 + 品牌/分类封面 */
+.crumb{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;color:#777;padding:14px 0 12px;border-bottom:1px solid #eee;margin-bottom:14px}
+.crumb a,.crumb button{color:#111;text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.crumb span{color:#aaa}.crumb b{font-weight:500;color:#777}
+.pban{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);align-items:center;background:#f5f2ec;border-radius:4px;overflow:hidden;aspect-ratio:3/1;max-height:300px;width:100%}
+.pbt{padding:0 0 0 clamp(14px,3vw,36px)}
+.pbt span{display:block;font-size:10px;letter-spacing:.2em;color:#9a7426;font-weight:700;margin-bottom:6px}
+.pbt b{display:block;font-size:clamp(20px,4.2vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em;color:#111}
+.pbi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2%;padding:4% 3% 4% 0;align-items:center}
+.pbi .spr{width:100%;aspect-ratio:1;mix-blend-mode:multiply}
+.pinfo{padding:16px 2px 14px;border-bottom:1px solid #eee;margin-bottom:4px}
+.pinfo h2{font-size:24px;font-weight:800;margin:0 0 6px;letter-spacing:-.01em}
+.pinfo p{margin:0;font-size:15px;line-height:1.65;color:#444;max-width:46em}
+.pinfo small{display:block;margin-top:8px;font-size:12px;color:#8a8a8a}
+.pinfo.plain{padding-top:4px}
+@media(max-width:680px){.pban{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);aspect-ratio:2.4/1}.pbi{grid-template-columns:repeat(3,minmax(0,1fr))}.pbi .spr:nth-child(n+4){display:none}.pinfo h2{font-size:20px}.pinfo p{font-size:14px}}
+
+/* 三条杠：一级列表 + 二级滑入 */
+.ddin2{max-width:560px;margin:0 auto;padding:4px 18px 16px}
+.ddr{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:0;border-bottom:1px solid #ececec!important;background:none;padding:16px 2px!important;font-size:16px!important;font-weight:600;color:#111!important;text-decoration:none;cursor:pointer}
+.ddr i{font-style:normal;font-size:20px;color:#888;font-weight:400}
+.ddr small{color:#aaa;font-size:12px;font-weight:400}
+.ddr.wa-row{color:#9a7426!important}
+.ddback{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #111!important;background:none;padding:14px 0!important;font-size:15px!important;font-weight:800;color:#111;cursor:pointer}
+.ddv{animation:ddin .18s ease-out}
+@keyframes ddin{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.ddv{animation:none}}
+
+/* 信息格满版 + 收紧与采购记录的间距 */
+.facts{width:100vw;max-width:none!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}
+.facts span{padding:12px 16px}
+#records{margin-top:0!important;padding-top:20px!important}
+
+/* 右下角 WhatsApp 悬浮按钮 */
+.wafab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:5;width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:bottom .2s}
+.cartbar.on ~ .wafab{bottom:calc(86px + env(safe-area-inset-bottom))}
+body:has(.sheet.on) .wafab{display:none}
+@media(max-width:680px){.wafab{width:50px;height:50px;right:12px}}
+@media(max-width:680px){.pager .pg-nums button{min-width:34px;height:38px;font-size:15px;padding:0 4px}.pg-nums{gap:2px}.pg-gap{min-width:20px}}
+
+/* 合并流程+运费，整体收紧留白 */
+section{margin-top:24px}
+#vHome>section{margin-top:22px}
+.sh{margin-bottom:10px!important}
+.sh h2{margin:0 0 4px}
+.sh p{margin:0}
+.flowship .steps{margin-bottom:12px}
+.flowship .info{margin-top:0}
+#records,#faq{padding-top:18px!important;padding-bottom:18px!important}
+.shelf{margin-top:18px!important}
+.shelf:first-child{margin-top:0!important}
+footer{margin-top:28px!important}
+#catalog{margin-top:0!important}
+.crumb{padding:10px 0 8px!important;margin-bottom:10px!important}
+.pinfo{padding:12px 2px 10px!important}
+.pager{margin:18px 0 4px!important}
+@media(max-width:680px){section{margin-top:18px}#vHome>section{margin-top:16px}.shelf{margin-top:14px!important}}
+#vHome>section.hero2{margin-top:0!important}
+#records{margin-top:0!important}
+
+.wafab{width:64px!important;height:64px!important;right:26px!important;border:3px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+.wafab svg{width:36px;height:36px}
+@media(max-width:680px){.wafab{width:60px!important;height:60px!important;right:22px!important}.wafab svg{width:34px;height:34px}}
+
+/* 热门优惠推荐 */
+.otag{position:absolute;top:6px;left:6px;background:#111;color:#c9a24a;font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 7px;border-radius:2px;line-height:1.2}
+.shelf .psub{margin:2px 0 0;font-size:12px;color:#8a8a8a}
+.tsp{color:#8a8a8a;font-weight:400;font-size:.9em}
+.otag.in{position:static;display:inline-block;vertical-align:middle;margin-left:6px;font-size:12px}
+.pic .otag{top:8px;left:8px}
+
+/* 顾虑卡 / 编号流程 / 黑色收尾 */
+.worry{margin-top:20px!important}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wgrid article{border:1px solid #e6e6e6;padding:14px 14px 12px;border-radius:4px;background:#fff}
+.wgrid b{display:block;font-size:16px;font-weight:800;margin-bottom:4px}
+.wgrid p{margin:0;font-size:14px;line-height:1.6;color:#444}
+.wway{margin-top:10px;background:#111;color:#fff;padding:14px 16px;border-radius:4px;display:flex;gap:14px;align-items:baseline}
+.wway span{flex:none;color:#c9a24a;font-weight:800;font-size:13px;letter-spacing:.06em}
+.wway p{margin:0;font-size:14px;line-height:1.6;color:#eee}
+.nflow{list-style:none;margin:6px 0 14px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+.nflow li{position:relative;padding-top:44px}
+.nflow li b{position:absolute;top:0;left:0;width:34px;height:34px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;z-index:1}
+.nflow li:not(:last-child)::after{content:"";position:absolute;top:17px;left:34px;right:-12px;height:2px;background:#111}
+.nflow h3{margin:0 0 4px;font-size:15px;font-weight:800}
+.nflow p{margin:0;font-size:13px;line-height:1.55;color:#555}
+.closing{margin:24px calc(50% - 50vw) 0!important;width:100vw;background:#111;color:#fff;text-align:center;padding:30px 18px 32px}
+.closing h2{margin:0 0 6px;font-size:clamp(19px,3vw,26px);font-weight:800;color:#fff}
+.closing p{margin:0 0 16px;color:#bbb;font-size:13px}
+.cwa{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:#c9a24a;color:#111;font-weight:800;text-decoration:none;border-radius:4px}
+footer{margin-top:0!important}
+@media(max-width:680px){.wgrid{grid-template-columns:1fr;gap:8px}.wway{display:block}.wway span{display:block;margin-bottom:4px}
+ .nflow{grid-template-columns:1fr;gap:0}.nflow li{padding:0 0 16px 48px;min-height:34px}.nflow li:not(:last-child)::after{top:34px;left:16px;right:auto;width:2px;height:calc(100% - 34px)}}
+#records{margin-top:16px!important}
+
+.allbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid #eee;font-size:13px;color:#666}
+.allbar a{color:#111;font-weight:800;text-decoration:none;border-bottom:2px solid #c9a24a;padding-bottom:1px;white-space:nowrap}
+.bigall{display:flex;align-items:center;justify-content:center;margin:18px 0 0;min-height:52px;border:1.5px solid #111;border-radius:4px;color:#111;font-weight:800;font-size:16px;text-decoration:none;background:#fff}
+.bigall:hover{background:#111;color:#fff}
+.cbtn2{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.call{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid #fff;color:#fff;font-weight:800;text-decoration:none;border-radius:4px}
+@media(max-width:680px){.allbar span{font-size:12px}.cbtn2 a{flex:1 1 100%;justify-content:center}}
+
+/* 封面图：原图不加字，各尺寸都铺满 */
+.hs .cover.xmas{display:block;background-color:#f3e6d6;background-size:cover!important;background-position:70% center!important;cursor:pointer}
+@media(min-width:1200px){.hs .cover.xmas{background-image:none!important;overflow:hidden}
+.hs .cover.xmas::before,.hs .cover.xmas::after{content:'';position:absolute;background-image:none;background-repeat:no-repeat}
+.hs .cover.mpu::before,.hs .cover.mpu::after{background-image:url(c/mpu.jpg)}
+.hs .cover.beauty::before,.hs .cover.beauty::after{background-image:url(c/beauty.jpg)}
+.hs .cover.hh::before,.hs .cover.hh::after{background-image:url(c/hh.jpg)}
+.hs .cover.ship::before,.hs .cover.ship::after{background-image:url(c/ship.jpg)}
+.hs .cover.xmas::before{inset:-30px;background-size:cover;background-position:center;filter:blur(24px) brightness(.75)}
+.hs .cover.xmas::after{inset:0;background-size:contain;background-position:center}}
+.hs .cover.mpu{background-color:#0d1620;background-position:center!important}
+.hs .cover.beauty{background-color:#5a2a35;background-position:center!important}
+.hs button.cover{border:0;padding:0;font:inherit;color:inherit;text-align:left;border-radius:0;-webkit-appearance:none;appearance:none}
+.hs .cover.hh{background-color:#f3e6d6;background-position:center!important}
+.hs .cover.ship{background-color:#f3e6d6;background-position:center!important}
+
+/* 产品大图 */
+#dPic{position:relative;cursor:zoom-in}
+.zhint1{position:absolute;right:4px;bottom:4px;width:22px;height:22px;display:grid;place-items:center;background:rgba(17,17,17,.72);color:#fff;font-size:13px;line-height:1;border-radius:3px;pointer-events:none}
+.zoom{position:fixed;inset:0;z-index:2000;background:rgba(255,255,255,.98);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.zoom[hidden]{display:none}
+.zst{width:100%;flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.zimg{width:min(92vw,78vh,900px);aspect-ratio:1;background-color:#fff;background-repeat:no-repeat;background-size:400% 400%;transform-origin:0 0;will-change:transform}
+.zx{position:absolute;top:calc(10px + env(safe-area-inset-top));right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#111;color:#fff;font-size:26px;line-height:1;cursor:pointer;z-index:2}
+.zhn{margin:0 0 calc(14px + env(safe-area-inset-bottom));font-size:12px;color:#888}
+
+/* 中 / EN 切换 */
+.lbtn{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:42px;padding:0 4px;border:0;background:none;cursor:pointer;font:inherit;font-size:14px;font-weight:700;color:#111;flex:none}
+.lbtn b{font-weight:600}.lbtn b.on{color:#111;font-weight:800}.lbtn i{font-style:normal;color:#ccc}
+@media(max-width:760px){.lbtn{height:38px;padding:0 4px;font-size:12.5px}}
+.logo{min-width:0}.logo>span:last-child{min-width:0}.logo b,.logo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 手机不准左右滑：英文较长的字不撑宽页面 */
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+.allbar span{min-width:0;flex:1 1 auto}.allbar a{flex:none}.acts{flex:none}
+@media(max-width:760px){.bar1{gap:10px}}
+@media(max-width:420px){.ibtn{width:34px}.lbtn{min-width:30px}.logo b{font-size:13.5px}.bar1{gap:8px}.logo{gap:8px}.logo small{letter-spacing:.04em}}
+@media(max-width:360px){.logo{gap:6px}.mono{width:34px;height:34px}.logo small{display:none}.lbtn{padding:0 2px}.ibtn{width:34px}}
+
+/* Healthy Haniel 主推区 */
+#hh{margin-top:18px!important}
+.hhb{border:1px solid #e6e6e6;border-top:3px solid #c9a24a;border-radius:4px;padding:18px 18px 16px;background:#fff}
+.hhk{font-size:12px;font-weight:800;letter-spacing:.08em;color:#9a7426}
+.hhb h2{margin:4px 0 6px;font-size:26px;line-height:1.15}
+.hhs{margin:-6px 0 12px;font-size:12.5px;line-height:1.6;color:#8a8a8a}
+.hhi{margin:0 0 12px;font-size:14px;line-height:1.65;color:#444}
+.hhp{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hhp li{background:#f6f6f6;border-radius:4px;padding:10px 12px}
+.hhp b{display:block;font-size:14px;margin-bottom:2px}.hhp span{font-size:13px;color:#555;line-height:1.5}
+.hhbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:0;border-radius:4px;background:#111;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.hhsh{margin-top:18px}.hhsh h2{margin:0}.hhsh p{margin:2px 0 0;font-size:12px;color:#8a8a8a}
+.hhneed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+.hhg{display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid #e6e6e6;border-radius:4px;background:#fff;padding:12px 8px;font:inherit;color:#111;cursor:pointer;text-align:center}
+.hhg .spr{width:84px;height:84px}
+.hhg b{font-size:14px;line-height:1.3}.hhg small{font-size:12px;color:#8a8a8a}
+.tile .hot{position:absolute;top:6px;right:6px;background:#c9a24a;color:#111;font-size:11px;font-weight:800;padding:3px 7px;border-radius:2px;line-height:1.2}
+.sh2{margin-top:22px}.sh2 h2{margin:0}.sh2 p{margin:2px 0 0;font-size:12px;color:#8a8a8a}
+@media(max-width:680px){.hhp{grid-template-columns:1fr}.hhneed{grid-template-columns:repeat(2,minmax(0,1fr))}.hhb h2{font-size:22px}.hhbtn{width:100%;justify-content:center}}
+
+.hhc{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.hhc li{font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:#f4f1ea;color:#6b5320}
+.hhc li::before{content:"✓ ";color:#c9a24a}
+
+.hhg{flex-direction:row;justify-content:flex-start;text-align:left;padding:8px 10px;gap:10px}
+.hhg .spr{width:52px;height:52px;flex:none}
+.hhg b{display:block}.hhg span.t{display:flex;flex-direction:column}
+#hhrow .shelf{margin-top:22px!important}
+.hhsh .hhk{margin-bottom:2px}.hhsh p{margin:4px 0 0;font-size:13px;color:#666}
+#worry #records{background:none!important;margin:8px 0 10px!important;padding:0!important}
+.wq{padding:2px 0 0}
+.wq b{display:block;font-size:16px;font-weight:800;margin-bottom:4px}.wq p{margin:0;font-size:14px;line-height:1.6;color:#444}
+#worry .wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:680px){#worry .wgrid{grid-template-columns:1fr}}
+#hhrow .shelf{margin-top:12px!important}
+.hhstory{border-left:3px solid #c9a24a;padding:2px 0 2px 14px}
+.hhstory h2{margin:0 0 6px;font-size:26px;line-height:1.15}
+.hhstory p{margin:0 0 6px;font-size:14px;line-height:1.65;color:#444}
+@media(max-width:680px){.hhstory h2{font-size:22px}}
+.hhser{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 0 10px}
+.hhser div{background:#f6f4ef;border-radius:4px;padding:10px 12px}
+.hhser b{display:block;font-size:14px;margin-bottom:3px}.hhser span{font-size:12.5px;line-height:1.55;color:#555}
+@media(max-width:680px){.hhser{grid-template-columns:1fr}}
+/* 采购流程：手机也横排，可左右滑 */
+.fline{margin:4px 0 0;font-size:13px;color:#555}
+@media(max-width:680px){
+.nflow{display:flex!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;gap:10px!important;margin:6px -16px 8px 0!important;padding:0 16px 6px 0!important;scrollbar-width:none}
+.nflow::-webkit-scrollbar{display:none}
+.nflow li{flex:0 0 116px;scroll-snap-align:start;padding:42px 0 0!important;min-height:0!important}
+.nflow li:not(:last-child)::after{top:17px!important;left:34px!important;right:-10px!important;width:auto!important;height:2px!important}
+.nflow h3{font-size:14px}.nflow p{font-size:12px}
+}
+/* iPhone Safari：底部改白色 */
+html{background:#fff}
+.cartbar{background:#fff!important;color:#111!important;border-top:1px solid #e5e5e5;box-shadow:0 -8px 20px rgba(0,0,0,.06)}
+.cartbar button{background:#c9a24a!important;color:#111!important}
+footer{background:#fafafa!important;color:#666!important;border-top:1px solid #ececec;padding-bottom:calc(110px + env(safe-area-inset-bottom))!important}
+footer b{color:#111!important}
+</style>
+</head>
+<body>
+<div class="strip"><span class="sl">主推产品标马币价，其他产品下单时报当天价｜重量为预估，运费另计</span><span class="ss">主推标价 · 其他下单时报价 · 运费另计</span></div>
+<header>
+ <div class="wrap bar1">
+  <a class="logo" href="#home"><span class="mono"><img src="t/hanson_s.jpg" alt="Hanson"></span><span><b>hanson.au｜澳洲代购</b><small>SYDNEY · MALAYSIA</small></span></a>
+  <nav><a href="#home" data-v="home">首页</a><a href="#catalog" data-v="catalog" data-all>产品目录</a><a href="#process">代购流程</a><a href="#faq">FAQ</a></nav>
+  <div class="acts">
+   <button class="lbtn" id="langBtn" type="button" aria-label="中文 / English">EN</button>
+   <button class="ibtn" id="sBtn" type="button" aria-label="搜索" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg></button>
+   <button class="hbtn" id="favBtn" type="button" aria-pressed="false">收藏</button>
+   <button class="ibtn cartb" id="openCart" type="button" aria-label="下单清单"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><i id="cnt">0</i></button>
+   <button class="ibtn" id="mBtn" type="button" data-dd aria-label="菜单：品牌与分类" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+  </div>
+ </div>
+</header>
+
+<div class="tabs" id="tabs"><a href="#home" data-v="home">首页</a><a href="#catalog" data-v="catalog" data-all>产品目录</a></div>
+<div class="ddm" id="ddm" hidden><div class="ddin2">
+ <div class="ddv" data-view="root">
+  <a class="ddr" href="#home">首页</a>
+  <button type="button" class="ddr" data-sub="cats">产品分类<i>›</i></button>
+  <button type="button" class="ddr" data-sub="brands">品牌<i>›</i></button>
+  <a class="ddr" href="#catalog" data-all>全部产品</a>
+  <a class="ddr" href="#records">真实采购记录</a>
+  <a class="ddr" href="#process">代购流程</a>
+  <a class="ddr" href="#faq">常见问题</a>
+  <button type="button" class="ddr" id="ddFav" data-jump="1" data-clearbrand="1">我的收藏</button>
+  <button type="button" class="ddr" data-act="cart">下单清单</button>
+  <button type="button" class="ddr" id="ddLang">English</button>
+  <a class="ddr wa-row" href="https://wa.me/60146369279" target="_blank" rel="noopener">WhatsApp 联系 Hanson</a>
+ </div>
+ <div class="ddv" data-view="cats" hidden><button type="button" class="ddback" data-back>‹ 产品分类</button><div id="ddCats"></div></div>
+ <div class="ddv" data-view="brands" hidden><button type="button" class="ddback" data-back id="ddBH">‹ 品牌</button><div id="ddBrands"></div></div>
+</div></div>
+<div class="sbar" id="sbar" hidden><div class="sin"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="搜索品牌、产品或规格" aria-label="搜索产品" autocomplete="off"><button type="button" id="sClose" aria-label="关闭搜索">×</button></div></div>
+<main class="wrap" id="top">
+<div id="vHome">
+ <!-- 封面轮播：1200×600 图，加新图就照下面格式加一行 -->
+ <section class="hero2" aria-roledescription="carousel" aria-label="封面">
+ <div class="hs" id="hs">
+  <button type="button" class="cover hsl xmas hh" data-brandjump="Healthy Haniel" aria-label="Healthy Haniel 全系列" style="background-image:url(c/hh.jpg)"></button>
+  <div class="cover hsl xmas mpu" role="button" tabindex="0" data-det="p589" data-dv="1" aria-label="Healthy Haniel Men's Power Up 产品详情" style="background-image:url(c/mpu.jpg)"></div>
+  <div class="cover hsl xmas beauty" role="button" tabindex="0" data-det="p581" data-dv="1" aria-label="Healthy Haniel Beauty All-in-One 产品详情" style="background-image:url(c/beauty.jpg)"></div>
+  <a class="cover hsl xmas ship" href="#process" aria-label="运费说明" style="background-image:url(c/ship.jpg)"></a>
+ </div>
+ <button type="button" class="harr l" id="hPrev" aria-label="上一张">‹</button><button type="button" class="harr r" id="hNext" aria-label="下一张">›</button>
+ <div class="hdots" id="hdots"></div>
+ </section>
+ <div class="allbar"><span>1,247 款澳洲药房产品</span><a href="#catalog" data-all>看全部产品 →</a></div>
+ <section id="hh">
+  <div class="hhstory">
+   <h2>Healthy Haniel</h2>
+   <p>Healthy Haniel 是源自悉尼的本土保健品牌，经营超过十年，坚持全部产品在澳洲生产。</p>
+   <p>品牌以传统用法结合现代研究研发配方，从原料挑选到生产流程层层把关；产品不添加人工色素、香精、甜味剂及防腐剂，并尽量减少黏合剂与填充剂。</p>
+   <div class="hhser">
+    <div><b>Premium 系列</b><span>Beauty All-in-One、Hair Growth Support、OPCs Max、Liver Support、Joint Care、Sugar Balance、Wild Dark Propolis 等</span></div>
+    <div><b>Classic 系列</b><span>鱼油、蜂王浆、红袋鼠精、Liver Tonic、蜂胶等经典产品</span></div>
+   </div>
+   <p>全系列共 22 款，由 Hanson 在悉尼直接采购，打包后空运马来西亚。</p>
+  </div>
+  <div id="hhrow"></div>
+ </section>
+ <section class="worry" id="worry">
+  <div class="sh"><h2>真实采购与打包记录</h2></div>
+  <div class="media" id="records">
+   <article class="mcard"><span class="flag">SYDNEY 药房</span><video controls playsinline preload="metadata" poster="t/pharmacy.jpg"><source src="t/pharmacy.mp4" type="video/mp4"></video><div class="mcopy"><b>药房现场采购</b></div></article>
+   <article class="mcard"><span class="flag">真实订单</span><video controls playsinline preload="metadata" poster="t/packing.jpg"><source src="t/packing.mp4" type="video/mp4"></video><div class="mcopy"><b>打包与出货记录</b></div></article>
+   <article class="mcard"><span class="flag">产品实拍</span><video controls playsinline preload="metadata" poster="t/product.jpg"><source src="t/product.mp4" type="video/mp4"></video><div class="mcopy"><b>采购产品确认</b></div></article>
+   <article class="mcard"><span class="flag">即将更新</span><div class="vslot"><span class="play"></span><small>新的采购视频即将上传</small></div><div class="mcopy"><b>最新一趟采购</b></div></article>
+  </div>
+ </section>
+
+
+
+
+
+
+ <section id="shelves"></section>
+ <section id="process" class="flowship">
+  <div class="sh"><h2>采购流程与运费</h2></div>
+  <ol class="nflow">
+   <li><b>1</b><h3>下单</h3><p>加入清单，WhatsApp 发给 Hanson。</p></li>
+   <li><b>2</b><h3>运费付款</h3><p>Hanson 回复运费和付款方式。</p></li>
+   <li><b>3</b><h3>采购</h3><p>付款后采购，拍照或录视频。</p></li>
+   <li><b>4</b><h3>打包寄出</h3><p>空运马来西亚，附打包记录。</p></li>
+   <li><b>5</b><h3>收货</h3><p>约 7–14 天送到。</p></li>
+  </ol>
+  <p class="fline">运费：西马 RM30/kg 起，最低 1kg；东马约 RM40/kg。箱子太大会按箱子尺寸计算。</p>
+  </section>
+
+
+
+ <section id="faq">
+  <div class="sh"><h2>常见问题</h2></div>
+  <div class="faqs">
+  <details><summary>是不是正品？</summary><p>全部由 Hanson 在悉尼现场采购，采购和打包都有实拍记录，见上方视频。</p></details>
+  <details><summary>价格怎么算？</summary><p>推荐产品标马币价，已含代购服务费；其他产品下单时报当天价。运费另计。</p></details>
+  <details><summary>运费怎么算？</summary><p>西马 RM30/kg 起，最低 1kg；东马约 RM40/kg。按实际重量或箱子尺寸算出的体积重量，取较大者；箱子太大会按箱子计算，以打包后为准。</p></details>
+  <details><summary>东马能不能寄？</summary><p>可以。含油等部分商品寄东马受限，付款前会先确认。</p></details>
+  <details><summary>怎么付款？</summary><p>WhatsApp 确认运费后，用 HLB 银行转账或 HLB DuitNow 二维码付款。账号和二维码在 WhatsApp 发给你，付款后才采购。</p></details>
+  </div>
+ </section>
+ <section class="closing">
+  <h2>想买的产品加进清单，WhatsApp 直接下单</h2>
+  <div class="cbtn2"><a class="cwa" href="https://wa.me/60146369279" target="_blank" rel="noopener">WhatsApp 联系 Hanson</a></div>
+ </section>
+</div>
+<div id="vCat" hidden>
+ <section id="catalog">
+  <nav class="crumb" id="crumb" aria-label="当前位置"></nav>
+  <div id="phead"></div>
+  <div class="filters">
+   <select id="brand" hidden aria-hidden="true"><option value="">全部品牌</option></select><span id="fchips"></span>
+   <span class="count" id="meta">正在载入产品…</span>
+  </div>
+  <div class="ctabs" id="chips" role="tablist" aria-label="产品分类"></div>
+  <div class="grid" id="grid"></div>
+  <div class="pager" id="pager"></div>
+ </section>
+
+</div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><b>hanson.au｜澳洲代购</b><p>澳洲现场采购 · 马来西亚顾客代购服务</p><p>WhatsApp +60 14-636 9279</p></div>
+  <div><p>Operated by Genesis Design &amp; Marketing</p><p>SSM Registered Enterprise</p></div>
+ </div>
+</footer>
+
+<div class="cartbar" id="cartbar"><div class="wrap"><div id="barTxt"></div><button type="button" id="openCart2">查看清单</button></div></div>
+<a class="wafab" href="https://wa.me/60146369279" target="_blank" rel="noopener" aria-label="WhatsApp 联系 Hanson"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3.1 29l6.4-1.8c2 1.1 4.2 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2 0-4-.5-5.7-1.6l-.4-.2-3.8 1 1-3.7-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.2 10 10 5.4 16 5.4S26.8 10 26.8 15.8 22 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+ <div class="panel">
+  <div class="ph"><h2 id="sheetTitle">我的下单清单</h2><button class="x" id="close" type="button" aria-label="关闭">×</button></div>
+  <div id="lines"></div>
+  <div class="sum" id="sum"></div>
+  <p class="note">用 WhatsApp 发送后，Hanson 会确认库存、运费和付款方式，付款后才采购。</p>
+  <label for="cname">你的名字</label><input id="cname" autocomplete="name">
+  <label for="area">寄送地区</label>
+  <select id="area"><option value="西马">西马</option><option value="东马">东马</option></select>
+  <a class="wa" id="wa" href="https://wa.me/60146369279" target="_blank" rel="noopener">WhatsApp 下单</a>
+ </div>
+</div>
+
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="产品大图"><button type="button" class="zx" id="zx" aria-label="关闭大图">×</button><div class="zst" id="zst"><div class="zimg" id="zimg" role="img"></div></div><p class="zhn">双指或双击放大 · 点空白处关闭</p></div>
+<div class="sheet" id="detail" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+ <div class="panel">
+  <button class="x dx" id="dClose" type="button" aria-label="关闭">×</button>
+  <div class="dtop"><div id="dPic"></div><div class="dhd"><div class="brand" id="dBrand"></div><h2 id="dTitle"></h2><div id="dSub"></div></div></div>
+  <div class="dbuy">
+   <div class="dlab">规格</div><div class="dchips" id="dChips" role="radiogroup" aria-label="选择规格"></div>
+   <div class="dprice"><b id="dPrice"></b><span id="dW"></span></div>
+   <div class="dact"><div class="dq"><button type="button" id="dMinus" aria-label="减少">−</button><span id="dQty">1</span><button type="button" id="dPlus" aria-label="增加">+</button></div><button type="button" class="dadd" id="dAdd">加入清单</button></div>
+  </div>
+  <div id="dInfo"></div>
+  <p class="note">主推产品价格已含代购服务费，不含运费，每周更新；其他产品下单时报当天价，库存以 WhatsApp 确认为准。</p>
+ </div>
+</div>
+
+<script>
+{
+const WA='60146369279',PAGE=12;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rm=n=>n==null?'询价*':'RM '+Number(n).toFixed(2);
+/* 主推产品：只有这些显示价格和折扣，其他显示“询价”。加主推：在 brands 加品牌名，或在 ids 加产品编号（如 'p12'），并把价格从 products_full 补回 products.json */
+const FEATURED={brands:['Healthy Haniel'],ids:[]};
+const isFeat=p=>FEATURED.brands.includes(p.brand)||FEATURED.ids.includes(p.id);
+function applyFeatured(d){d.products.forEach(p=>{if(!isFeat(p))p.variants.forEach(v=>{v.myr=null;delete v.off})})}
+const spr=(v,cls,label)=>`<div class="spr ${cls}" role="img" aria-label="${esc(label)}" style="background-image:url(s/${+v.img[0]}.webp);background-position:${(v.img[1]%4)*100/3}% ${Math.floor(v.img[1]/4)*100/3}%"></div>`;
+const pal=[["#0e3a5b","#e9f1f8"],["#7a2e2e","#f6e3d0"],["#2e5a4a","#e9f3ea"],["#5a3d1e","#f5e8cf"],["#5b2a55","#f6e4f2"],["#1f4f5a","#dff1f3"],["#6b3a14","#fbe9d6"],["#3c4a1e","#eef2d9"]];
+const colors=b=>pal[[...b].reduce((a,c)=>a+c.charCodeAt(0),0)%pal.length];
+const cats=[['全部产品',null],['鱼油系列','fish'],['美容营养','beauty'],['维生素','vitamins'],['日常保健','everyday'],['放松与镁','sleep'],['女性保养','women'],['我的收藏','fav']];
+let data={products:[]},brand='',cat=0,page=1,sel={},cart=[],favs=[];
+try{cart=JSON.parse(localStorage.getItem('hanson-cart')||'[]');favs=JSON.parse(localStorage.getItem('hanson-favs')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('hanson-cart',JSON.stringify(cart));localStorage.setItem('hanson-favs',JSON.stringify(favs))}catch(e){}};
+function bottle(p){
+ const [bg,lab]=colors(p.brand);
+ return `<svg viewBox="0 0 80 120" aria-hidden="true"><rect x="26" y="4" width="28" height="15" rx="3" fill="#e9e6df"/><rect x="25" y="16" width="30" height="5" rx="2" fill="${bg}"/><rect x="14" y="20" width="52" height="94" rx="12" fill="#fbfbf9" stroke="#e2ded4"/><rect x="16" y="44" width="48" height="44" rx="3" fill="${bg}"/><rect x="20" y="52" width="40" height="6" rx="2" fill="${lab}"/><rect x="20" y="62" width="28" height="4" rx="2" fill="${lab}" opacity=".7"/><rect x="20" y="70" width="34" height="4" rx="2" fill="${lab}" opacity=".5"/></svg>`;
+}
+function card(p){
+ const i=sel[p.id]??0,v=p.variants[i],f=favs.includes(p.id);
+ return `<article class="card">
+  <div class="pic" data-det="${esc(p.id)}">${v.img?spr(v,'',p.brand+' '+p.name):bottle(p)}${v.off?`<span class="otag">-${v.off}%</span>`:''}<button class="fav" type="button" data-fav="${esc(p.id)}" aria-pressed="${f}" aria-label="收藏">${f?'♥':'♡'}</button></div>
+  <div class="body">
+   <div class="brand">${esc(p.brand)}</div>
+   <h3 data-det="${esc(p.id)}">${esc(p.name)}</h3>
+   ${p.zh?`<p class="zh">${esc(p.zh)}</p>`:''}
+   ${p.use?`<p class="desc">${esc(pt(p,'use'))}</p>`:''}
+   <div class="cfoot"><div class="price">${rm(v.myr)}</div>
+   <div class="row">${p.variants.length>1?`<select data-sel="${esc(p.id)}" aria-label="选择规格">${p.variants.map((x,k)=>`<option value="${k}"${k===i?' selected':''}>${esc(x.spec)}</option>`).join('')}</select>`:`<select disabled aria-label="规格"><option>${esc(v.spec)}</option></select>`}<span class="wt">${v.g?`≈ ${v.g}g`:'&nbsp;'}</span></div>
+   <div class="btns"><button class="det" type="button" data-det="${esc(p.id)}">查看详情</button><button class="add" type="button" data-add="${esc(p.id)}">加入清单</button></div></div>
+  </div></article>`;
+}
+// 搜索：繁简通用、忽略空格和符号、马来西亚常用说法同义词
+const T2S={"魚": "鱼", "膠": "胶", "維": "维", "鈣": "钙", "鎂": "镁", "鋅": "锌", "鐵": "铁", "護": "护", "葉": "叶", "黃": "黄", "蘆": "芦", "薈": "荟", "髮": "发", "膚": "肤", "臟": "脏", "衛": "卫", "體": "体", "營": "营", "養": "养", "質": "质", "頭": "头", "關": "关", "節": "节", "視": "视", "腦": "脑", "記": "记", "憶": "忆", "壓": "压", "膽": "胆", "婦": "妇", "兒": "儿", "寶": "宝", "嬰": "婴", "蝦": "虾", "紅": "红", "華": "华", "漿": "浆", "綠": "绿", "藍": "蓝", "樂": "乐", "調": "调", "腎": "肾", "補": "补", "劑": "剂", "腸": "肠", "減": "减", "錳": "锰", "過": "过", "濾": "滤", "顏": "颜", "運": "运", "動": "动", "強": "强", "絲": "丝", "蘭": "兰", "麥": "麦", "檸": "柠", "鹽": "盐", "醫": "医", "藥": "药", "類": "类", "綜": "综", "複": "复", "種": "种", "蟲": "虫", "產": "产", "熱": "热", "軟": "软", "顆": "颗", "環": "环", "痠": "酸", "勞": "劳", "腳": "脚", "結": "结", "濕": "湿", "澤": "泽", "乾": "干", "淨": "净", "潤": "润", "臉": "脸", "鬆": "松", "專": "专", "業": "业", "嚨": "咙", "經": "经", "歲": "岁", "對": "对", "樣": "样", "這": "这", "個": "个", "為": "为", "與": "与", "們": "们", "來": "来", "時": "时", "會": "会", "長": "长", "開": "开", "發": "发", "問": "问", "題": "题", "見": "见", "後": "后", "點": "点", "實": "实", "際": "际", "應": "应", "當": "当", "該": "该", "讓": "让", "於": "于", "從": "从", "還": "还", "給": "给", "條": "条", "語": "语", "準": "准", "備": "备", "驗": "验", "較": "较", "機": "机", "場": "场", "設": "设", "計": "计", "並": "并", "無": "无", "數": "数", "據": "据", "價": "价", "錢": "钱", "買": "买", "賣": "卖", "進": "进", "貨": "货", "規": "规", "說": "说", "圖": "图", "觀": "观", "電": "电", "話": "话", "聯": "联", "絡": "络", "訂": "订", "單": "单", "號": "号", "碼": "码", "薊": "蓟", "鯊": "鲨", "鎮": "镇", "靜": "静", "傷": "伤", "莖": "茎", "薑": "姜", "黴": "霉", "齡": "龄", "輔": "辅", "憂": "忧", "鬱": "郁", "慮": "虑", "緊": "紧", "張": "张", "壯": "壮", "陽": "阳", "癒": "愈", "療": "疗", "傳": "传", "統": "统", "純": "纯", "濃": "浓", "縮": "缩", "換": "换", "舊": "旧", "釋": "释", "錠": "锭", "裝": "装", "優": "优", "異": "异", "選": "选", "擇": "择", "適": "适", "齒": "齿", "齦": "龈", "紋": "纹", "皺": "皱", "彈": "弹", "細": "细", "緻": "致", "腫": "肿", "脹": "胀", "氣": "气", "虛": "虚", "媽": "妈"};
+function sCanon(x){x=String(x||'').toLowerCase().replace(/[\u3400-\u9fff]/g,c=>T2S[c]||c);
+ x=x.replace(/维他命|维生素/g,' vitamin ').replace(/\bvitamins?\b/g,' vitamin ').replace(/\bvit\.?\s*(?=[abcdek]\b|[abcdek]\d|b\s*complex)/g,'vitamin ');
+ return x.replace(/['’`]/g,'').replace(/[\s\-_.·,，、+&\/()（）:;：；|]+/g,' ').trim()}
+function sNorm(x){return sCanon(x).replace(/ /g,'')}
+function sPrep(x){const w=sCanon(x);return {w:' '+w+' ',j:w.replace(/ /g,'')}}
+const SYN=[['鱼油','fishoil','omega','omega3','欧米伽','欧米茄','minyakikan','深海鱼油'],['磷虾油','磷虾','krill','krilloil','minyakkrill'],
+['胶原蛋白','胶原','collagen','kolagen'],['钙','钙片','补钙','calcium','kalsium'],['镁','镁片','magnesium'],['锌','zinc','zink'],['铁','补铁','iron','besi','zatbesi'],
+['益生菌','probiotic','probiotics','probiotik','肠道','肠胃','gut'],['护肝','肝','肝脏','liver','milkthistle','奶蓟','hati'],
+['葡萄糖胺','氨糖','glucosamine','关节','joint','sendi'],['叶黄素','lutein','护眼','眼睛','eye','mata','视力','bilberry','越橘'],
+['褪黑','褪黑素','melatonin','sleep','睡眠','助眠','失眠','tidur'],['孕妇','怀孕','孕期','备孕','哺乳','pregnancy','pregnant','prenatal','natal','conceive','breastfeeding','hamil','ibuhamil','mengandung'],
+['儿童','小孩','孩子','宝宝','kids','kid','children','child','junior','kanakkanak','budak'],['男士','男性','men','mens','male','lelaki'],['女士','女性','women','womens','female','wanita'],
+['coq10','辅酶','q10','辅酶q10'],['蜂王浆','蜂皇浆','蜂王乳','royaljelly','royal'],['蜂胶','propolis'],['角鲨烯','鲨烯','squalene'],['卵磷脂','lecithin'],
+['葡萄籽','grapeseed','opc','opcs'],['头发','护发','生发','hair','rambut'],['皮肤','美白','美容','skin','kulit','beauty','kecantikan'],
+['综合vitamin','复合vitamin','多种vitamin','multivitamin','multi','multivit'],['vitaminc','vc','vitc'],['vitamind','vitamind3','vd','d3','vd3'],['vitaminb','b群','b族','bcomplex','vitaminbcomplex'],['vitamine','ve'],
+['mpu','menspowerup','menpowerup','powerup'],['袋鼠精','袋鼠','redkangaroo','kangaroo'],['免疫','抵抗力','immune','immunity','imun','imuniti','daya tahan'],
+['心脏','heart','jantung','cardio'],['胆固醇','cholesterol','kolesterol'],['压力','焦虑','stress','tekanan','anxiety','ashwagandha'],['能量','精力','疲劳','energy','tenaga'],
+['减肥','瘦身','体重','weight','weightloss','slim','kurus'],['血糖','sugar','sugarbalance','gula'],['蔓越莓','cranberry'],['姜黄','turmeric','kunyit'],['维骨力','glucosaminesulfate'],
+['naturesway','natureway','佳思敏'],['swisse','swiss','斯维诗'],['blackmores','blackmore','澳佳宝'],['healthyhaniel','haniel'],['lifespace','益倍适'],['healthycare'],['thompsons','thompson'],['naturesown','natureown']
+].map(g=>g.map(sNorm));
+function sAlts(t){const a=new Set([t]);for(const g of SYN){if(g.includes(t))g.forEach(x=>a.add(x))}return [...a]}
+function sHit(H,t){return sAlts(t).some(x=>x&&(/^[a-z0-9]{1,3}$/.test(x)?new RegExp('[^a-z0-9]'+x+'[^a-z0-9]').test(H.w):H.j.includes(x)))}
+function sMatch(H,q){const raw=String(q||'').trim();if(!raw)return true;const j=sNorm(raw);if(!j)return true;
+ if(sAlts(j).length>1||!/\s/.test(raw))return sHit(H,j);
+ if(sHit(H,j))return true;
+ const toks=raw.split(/\s+/).map(sNorm).filter(Boolean);return toks.every(t=>sHit(H,t))}
+function sHay(p){let t=p.brand+' '+p.name+' '+(p.kw||'')+' '+(p.use||'')+' '+p.variants.map(v=>v.spec).join(' ');
+ if(/\b(bio|mega|extra|ester|sugarless|super|high|hi)[\s-]*c\b|\bc\s*\d{3,4}\s*(mg)?\b/i.test(p.name))t+=' vitamin c';
+ return sPrep(t)}
+
+function filtered(){
+ const q=$('q').value,c=cats[cat][1];
+ return data.products.filter(p=>{
+  if(brand&&p.brand!==brand)return false;
+  if(hhg){const g=HH_GROUPS.find(x=>x[0]===hhg);if(g&&!g[3].includes(p.id))return false}
+  if(c==='fav'){if(!favs.includes(p.id))return false}else if(c&&p.cat!==c)return false;
+  return sMatch(p._h||(p._h=sHay(p)),q)});
+}
+function mixBrands(list){const g={};for(const p of list)(g[p.brand]=g[p.brand]||[]).push(p);
+ const mo=p=>Math.max(0,...p.variants.map(v=>v.off||0));
+ const bs=Object.keys(g).sort((a,b)=>brandRank(a)-brandRank(b));bs.forEach(b=>g[b].sort((x,y)=>mo(y)-mo(x)));
+ const out=[];let i=0,left=true;while(left){left=false;for(const b of bs){if(i<g[b].length){out.push(g[b][i]);left=true}}i++}return out}
+function render(){
+ let list=filtered();if(!brand&&!$('q').value.trim())list=mixBrands(list);const pages=Math.max(1,Math.ceil(list.length/PAGE));
+ page=Math.min(page,pages);
+ $('grid').innerHTML=list.slice((page-1)*PAGE,page*PAGE).map(card).join('')||'<p class="empty">没有找到这个产品，可以直接 WhatsApp 问 Hanson。</p>';
+ $('meta').textContent=`共 ${list.length} 款产品`;
+ const st=Math.max(1,Math.min(page-2,pages-4)),nums=[...new Set([1,...[0,1,2,3,4].map(i=>st+i),pages])].filter(n=>n>=1&&n<=pages).sort((a,b)=>a-b);
+ let h='',last=0;
+ for(const n of nums){if(n-last>1)h+='<span class="pg-gap">…</span>';h+=`<button type="button" data-page="${n}"${n===page?' aria-current="true"':''}>${n}</button>`;last=n}
+ $('pager').innerHTML=pages>1?`<div class="pg-nums">${h}</div><div class="pg-nav"><button type="button" class="pg-prev" data-page="${Math.max(1,page-1)}"${page===1?' disabled':''}>← 上一页</button><button type="button" class="pg-next" data-page="${Math.min(pages,page+1)}"${page===pages?' disabled':''}>下一页 →</button></div>`:'';
+ $('chips').innerHTML=cats.map(([t],k)=>`<button type="button" role="tab" data-cat="${k}" aria-selected="${k===cat}" aria-pressed="${k===cat}">${t}</button>`).join('');$('fchips').innerHTML=($('q').value.trim()?`<button type="button" class="fchip" data-clr="q">搜索：${esc($('q').value.trim())} ×</button>`:'');{const on=$('chips').querySelector('[aria-selected=true]');if(on&&on.scrollIntoView&&$('chips').scrollWidth>$('chips').clientWidth)$('chips').scrollLeft=on.offsetLeft-24}
+ $('favBtn').setAttribute('aria-pressed',cats[cat][1]==='fav');pageHead(list);
+}
+
+const BRAND_ORDER=['Healthy Haniel','Swisse','Blackmores','Bioglan','Healthy Care',"Nature's Way",'Ostelin','Life-Space',"Thompson's","Nature's Own",'GO Healthy','Nutra-Life','Cenovis','Wagner',"Caruso's",'Ethical Nutrients','Microgenics'];
+const brandRank=b=>{const i=BRAND_ORDER.indexOf(b);return i<0?99:i};
+const BRAND_INTRO={
+ 'Bioglan':'Bioglan 是澳洲药房常见的保健品牌，产品包括鱼油、超级食物粉和维生素等。',
+ 'Blackmores':'Blackmores 于 1932 年在澳洲创立，是澳洲历史较久的保健品牌，产品涵盖鱼油、维生素和矿物质等。',
+ "Caruso's":"Caruso's 是澳洲的天然保健品牌，产品以草本和营养补充品为主。",
+ 'Cenovis':'Cenovis 是澳洲药房常见的维生素品牌，产品以复合维生素和矿物质为主。',
+ 'Ethical Nutrients':'Ethical Nutrients 是澳洲药房常见的营养补充品牌，产品包括益生菌和矿物质等。',
+ 'GO Healthy':'GO Healthy 是新西兰的保健品牌，产品种类包括鱼油、维生素和草本补充品。',
+ 'Healthy Care':'Healthy Care 是澳洲药房常见的保健品牌，产品种类多，价格亲民。',
+ 'Healthy Haniel':'Healthy Haniel 是悉尼本地保健品牌，经营超过十年，全部产品在澳洲生产，不加人工色素、香精、甜味剂和防腐剂。Hanson 在悉尼直接采购。',
+ 'Life-Space':'Life-Space 是澳洲药房常见的益生菌品牌，有成人、儿童和孕期等不同系列。',
+ 'Microgenics':'Microgenics 是澳洲的营养补充品牌，产品包括镁、胶原蛋白和运动营养等。',
+ "Nature's Own":"Nature's Own 是澳洲药房常见的保健品牌，产品以维生素和矿物质为主。",
+ "Nature's Way":"Nature's Way 是澳洲药房常见的保健品牌，产品包括儿童维生素软糖和成人营养补充品。",
+ 'Nutra-Life':'Nutra-Life 是新西兰的保健品牌，产品包括维生素、矿物质和美容营养等。',
+ 'Ostelin':'Ostelin 是澳洲药房常见的品牌，产品以维生素 D 和钙为主。',
+ 'Swisse':'Swisse 于 1969 年在澳洲创立，产品种类很多，包括复合维生素、美容营养和鱼油等。',
+ "Thompson's":"Thompson's 是澳洲药房常见的保健品牌，产品以草本和营养补充品为主。",
+ 'Wagner':'Wagner 是澳洲药房常见的保健品牌，产品包括鱼油、关节保养和维生素等。'};
+const CAT_INTRO={fish:'鱼油、磷虾油等产品。含油产品寄东马受限，下单前请先确认。',beauty:'胶原蛋白、护肤与发甲相关的营养产品。',vitamins:'单一维生素和复合维生素产品。',everyday:'日常保健常用产品。',sleep:'镁片和放松类产品。',women:'女性常用的营养产品。',fav:'你点了心形收藏的产品，保存在这台手机上。'};
+function pban(list,label,name){const ps=list.filter(p=>p.variants[0].img).slice(0,5);return `<div class="pban"><div class="pbt"><span>${label}</span><b>${esc(name)}</b></div><div class="pbi">${ps.map(p=>spr(p.variants[0],'',p.brand+' '+p.name)).join('')}</div></div>`}
+function pageHead(list){
+ const c=cats[cat][1],q=$('q').value.trim();
+ const home='<a href="#home">首页</a><span>›</span>';
+ if(brand&&hhg){const g=HH_GROUPS.find(x=>x[0]===hhg);if(g){const all=data.products.filter(p=>g[3].includes(p.id));
+  $('crumb').innerHTML=home+`<button type="button" data-brandjump="${esc(brand)}">${esc(brand)}</button><span>›</span><b>${g[1]}</b>`;
+  $('phead').innerHTML=pban(all,'HEALTHY HANIEL',g[1])+`<div class="pinfo"><h2>${g[1]}</h2><p>${g[2]}</p></div>`;return}}
+ if(brand){const all=data.products.filter(p=>p.brand===brand);
+  $('crumb').innerHTML=home+`<button type="button" data-dd="brands">品牌</button><span>›</span><b>${esc(brand)}</b>`;
+  $('phead').innerHTML=pban(all,'BRAND',brand)+`<div class="pinfo"><h2>${esc(brand)}</h2><p>${esc(BRAND_INTRO[brand]||brand+' 是澳洲药房常见的保健品牌。')}</p></div>`;return}
+ if(c){const all=c==='fav'?data.products.filter(p=>favs.includes(p.id)):data.products.filter(p=>p.cat===c);
+  $('crumb').innerHTML=home+`<button type="button" data-dd="cats">分类</button><span>›</span><b>${cats[cat][0]}</b>`;
+  $('phead').innerHTML=(all.length?pban(all,'CATEGORY',cats[cat][0]):'')+`<div class="pinfo"><h2>${cats[cat][0]}</h2><p>${CAT_INTRO[c]||''}</p></div>`;return}
+ $('crumb').innerHTML=home+`<b>${q?'搜索结果':'产品目录'}</b>`;
+ $('phead').innerHTML=`<div class="pinfo plain"><h2>澳洲保健品产品目录</h2><p>${data.products.length} 款澳洲药房产品。Healthy Haniel 标马币价；*询价产品价格随 Chemist Warehouse 活动变动，下单时报当天价。</p></div>`;
+}
+const shelfCats=[['fish','鱼油系列'],['beauty','美容营养'],['vitamins','维生素']];
+function tile(p){const v=p.variants[0];return `<div class="tile"><div class="tp" data-det="${esc(p.id)}">${v.img?spr(v,'',p.brand+' '+p.name):bottle(p)}</div><div class="tb">${esc(p.brand)}</div><div class="tn" data-det="${esc(p.id)}">${esc(p.name)}</div><div class="tr"><b>${rm(v.myr)}</b><button class="ta" type="button" data-add="${esc(p.id)}" aria-label="加入清单">+</button></div></div>`}
+
+function bestV(p){const vs=p.variants.filter(v=>v.off&&v.img&&v.myr!=null);return vs.length?vs.reduce((a,b)=>b.off>a.off?b:a):null}
+function pickRow(list,cap,n){const bc={},chosen=[],seen=new Set();
+ const promo=list.map(p=>({p,v:bestV(p)})).filter(x=>x.v).sort((a,b)=>b.v.off-a.v.off);
+ for(const x of promo){if(cap&&(bc[x.p.brand]||0)>=cap)continue;bc[x.p.brand]=(bc[x.p.brand]||0)+1;chosen.push(x);seen.add(x.p.id)}
+ chosen.sort((a,b)=>brandRank(a.p.brand)-brandRank(b.p.brand)||b.v.off-a.v.off);
+ const out=chosen.slice(0,n);let filled=0;
+ for(const p of [...list].sort((a,b)=>brandRank(a.brand)-brandRank(b.brand))){if(out.length>=n)break;if(seen.has(p.id)||!p.variants[0].img)continue;if(cap&&(bc[p.brand]||0)>=cap)continue;bc[p.brand]=(bc[p.brand]||0)+1;out.push({p,v:p.variants[0]});seen.add(p.id);filled++}
+ return {out,filled}}
+const otag=o=>`-${o}%`;
+function ptile({p,v}){return `<div class="tile"><div class="tp" data-det="${esc(p.id)}">${spr(v,'',p.brand+' '+p.name)}${v.off?`<span class="otag">${otag(v.off)}</span>`:''}${HH_HOT.includes(p.id)?'<span class="hot">推荐</span>':''}</div><div class="tb">${esc(p.brand)}</div><div class="tn" data-det="${esc(p.id)}">${esc(p.name)} <span class="tsp">${esc(v.spec)}</span></div><div class="tr"><b>${rm(v.myr)}</b><button class="ta" type="button" data-addspec="${esc(p.id)}" data-spec="${esc(v.spec)}" aria-label="加入清单">+</button></div></div>`}
+const HH_GROUPS=[['men','男士活力','男士日常营养补充，例如 Men\'s Power Up 和红袋鼠精。',['p589','p596','p599']],
+ ['beauty','女士美容','胶原蛋白、美容和头发营养产品。',['p581','p595','p584','p594','p597']],
+ ['fish','鱼油与心脏保养','鱼油和辅酶 Q10 产品。',['p591','p592','p593','p582']],
+ ['daily','护肝与日常保健','护肝、蜂王浆、蜂胶、关节、钙和眼睛保养等日常产品。',['p587','p588','p586','p600','p602','p590','p585','p601','p583','p598']]];
+let hhg='';const HH_HOT=['p589','p581'];
+const HH_ORDER=["Men's Power Up",'Beauty All-in-One','Omega-3 Triple Pure Odourless Fish Oil','Omega 3 Fish Oil 1000mg','Omega-3 Max Super Concentrated Mini','Royal Jelly 1000mg','Red Kangaroo Essence 80000','Premium Collagen','Wild Dark Propolis 2000mg','Liver Support 52000mg Max','Pure Squalene 1000mg','Joint Care Advanced Glucosamine Plus','Hair Growth Support','CoQ10 Plus with Fish Oil and Vitamin E','Eye Health Support with Bilberry and Lutein','Lecithin 1200mg','Milk Calcium with Vitamins D3 & K2','OPCs Max','Probiotics Composite Powder for Men with Oyster Peptide 600 Billion','Probiotics Composite Powder for Women with Folic Acid 600 Billion','Liver Tonic 36000mg Plus Turmeric','Sugar Balance and Weight Loss Support'];
+function promoRow(){window._promoIds=new Set();
+ const hh=data.products.filter(p=>p.brand==='Healthy Haniel'&&p.variants.some(v=>v.img&&v.myr!=null));
+ const rk=p=>{const i=HH_ORDER.indexOf(p.name);return i<0?99:i};
+ const out=hh.sort((a,b)=>rk(a)-rk(b)).map(p=>({p,v:bestV(p)||p.variants.find(v=>v.img&&v.myr!=null)}));
+ if(!out.length)return '';
+ return `<div class="shelf brandrow"><div class="railw"><div class="rail">${out.map(ptile).join('')}</div><span class="hint" aria-hidden="true">滑动看更多 <b>→</b></span></div></div>`}
+function shelves(){
+ window._rowFill={};
+ $('hhrow').innerHTML=promoRow();
+ if($('hhneed'))$('hhneed').innerHTML=HH_GROUPS.map(([k,t,,ids])=>{const ps=ids.map(i=>data.products.find(p=>p.id===i)).filter(Boolean);const im=ps.find(p=>p.variants[0].img);return `<button type="button" class="hhg" data-hhg="${k}">${im?spr(im.variants[0],'',''):''}<span class="t"><b>${t}</b><small>${ps.length} 款</small></span></button>`}).join('');
+ $('shelves').innerHTML='<div class="sh2"><h2>其他澳洲品牌</h2><p>*询价产品价格随 Chemist Warehouse 活动变动，下单时报当天价</p></div>'+shelfCats.map(([c,t])=>{const isB=c.startsWith('b:'),bn=c.slice(2),k=cats.findIndex(x=>x[1]===c);
+  const list=data.products.filter(p=>isB?p.brand===bn:(p.cat===c&&p.brand!=='Healthy Haniel'));const {out,filled}=pickRow(list,isB?0:2,14);window._rowFill[t]=[out.length,filled];
+  return out.length?`<div class="shelf"><div class="sh"><div><h2>${t}</h2></div><button class="all" type="button" ${isB?`data-brandjump="${esc(bn)}"`:`data-cat="${k}" data-jump="1"`}>查看全部 →</button></div><div class="railw"><div class="rail">${out.map(ptile).join('')}</div><span class="hint" aria-hidden="true">滑动看更多 <b>→</b></span></div></div>`:''}).join('');
+}
+// Promo covers: to use your own picture, set img:'t/your-file.jpg' on a slide (it replaces the product collage)
+const SLIDES=[
+ {k:'Healthy Haniel 主推',t:'新西兰品牌\n澳洲直采',p:'Healthy Haniel 全系列，Sydney 药房现场采购，空运马来西亚。',go:'看 Healthy Haniel',act:{brand:'Healthy Haniel'},bg:'#f4f4f4',fg:'#111111',ac:'#c9a24a',btn:'#111111'},
+ {k:'12-19 澳洲药房价格',t:'本期价格\n已更新',p:'1,247 款按 Chemist Warehouse 12-19 现价换算马币，加入清单就能下单。',go:'开始选产品',act:{jump:'catalog'},bg:'#f4f4f4',fg:'#111111',ac:'#c9a24a',btn:'#111111',cat:'beauty'},
+ {k:'鱼油系列',t:'鱼油\n每天一粒',p:'Blackmores、Swisse、Healthy Haniel 等鱼油。含油产品寄东马受限，请先确认。',go:'看鱼油系列',act:{cat:'fish'},bg:'#f4f4f4',fg:'#111111',ac:'#c9a24a',btn:'#111111',cat:'fish'},
+ {k:'真实采购记录',t:'Sydney\n药房现场采购',p:'从采购到打包都有视频和照片记录。',go:'看采购视频',act:{jump:'records'},bg:'#f4f4f4',fg:'#111111',ac:'#c9a24a',btn:'#111111',img:'t/pharmacy.jpg'}
+];
+function slideImgs(sl){const pool=data.products.filter(p=>p.variants[0].img&&(sl.act.brand?p.brand===sl.act.brand:sl.cat?p.cat===sl.cat:true));return pool.slice(0,6)}
+function promo(){
+ $('slides').innerHTML=SLIDES.map((sl,i)=>`<div class="slide" style="--sbg:${sl.bg};--sfg:${sl.fg};--sac:${sl.ac};--sbtn:${sl.btn}"><div class="sc"><div class="sk">${esc(sl.k)}</div><h2>${esc(sl.t).replace(/\n/g,'<br>')}</h2><p>${esc(sl.p)}</p><button type="button" class="go" data-slide="${i}">${esc(sl.go)} →</button></div>${sl.img?`<div class="sv photo" role="img" aria-label="${esc(sl.k)}" style="background-image:url(${esc(sl.img)})"></div>`:`<div class="sv">${slideImgs(sl).map(p=>spr(p.variants[0],'',p.brand+' '+p.name)).join('')}</div>`}</div>`).join('');
+ $('dots').innerHTML=SLIDES.map((_,i)=>`<button type="button" data-dot="${i}" aria-label="第 ${i+1} 张"${i?'':' aria-current="true"'}></button>`).join('');
+}
+
+(function(){const hs=$('hs'),n=hs.children.length,dots=$('hdots');
+ dots.innerHTML=[...hs.children].map((_,i)=>`<button type="button" aria-label="第 ${i+1} 张"${i?'':' aria-current="true"'}></button>`).join('');
+ const cur=()=>Math.round(hs.scrollLeft/Math.max(1,hs.clientWidth));
+ const go=i=>{hs.scrollTo({left:hs.clientWidth*((i+n)%n),behavior:'smooth'})};
+ dots.addEventListener('click',e=>{const b=e.target.closest('button');if(b){go([...dots.children].indexOf(b));hold()}});
+ $('hPrev').onclick=()=>{go(cur()-1);hold()};$('hNext').onclick=()=>{go(cur()+1);hold()};
+ hs.addEventListener('scroll',()=>{const c=cur();[...dots.children].forEach((d,i)=>i===c?d.setAttribute('aria-current','true'):d.removeAttribute('aria-current'))},{passive:true});
+ let paused=0;const hold=()=>{paused=Date.now()+8000};
+ ['pointerdown','touchstart','mouseenter'].forEach(ev=>hs.addEventListener(ev,hold,{passive:true}));
+ const still=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+ if(!still)setInterval(()=>{if(document.hidden||Date.now()<paused||$('vHome').hidden)return;go(cur()+1)},2000);
+})();
+const goSlide=i=>{const el=$('slides');el.scrollTo({left:el.clientWidth*((i+SLIDES.length)%SLIDES.length),behavior:'smooth'})};
+const curSlide=()=>Math.round($('slides').scrollLeft/Math.max(1,$('slides').clientWidth));
+function goCat(){if(location.hash!=='#catalog')location.hash='catalog';else scrollTo(0,0)}
+function route(){const h=location.hash.slice(1),isCat=h==='catalog';$('vCat').hidden=!isCat;$('vHome').hidden=isCat;
+ document.querySelectorAll('[data-v]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===(isCat?'catalog':'home')));
+ const el=!isCat&&h&&h!=='home'&&document.getElementById(h);if(el)el.scrollIntoView();else scrollTo(0,0)}
+addEventListener('hashchange',route);
+function railHints(){
+ const still=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+ const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const r=e.target.querySelector('.rail');if(still||!r||r.scrollLeft>8)return;
+  setTimeout(()=>{r.scrollTo({left:70,behavior:'smooth'});setTimeout(()=>{if(!r.dataset.moved)r.scrollTo({left:0,behavior:'smooth'})},650)},300)}),{threshold:.6}):null;
+ document.querySelectorAll('.railw').forEach(w=>{const r=w.querySelector('.rail');
+  r.addEventListener('scroll',()=>{if(r.scrollLeft>90){w.classList.add('moved');r.dataset.moved=1}w.classList.toggle('end',r.scrollLeft+r.clientWidth>=r.scrollWidth-4)},{passive:true});
+  io&&io.observe(w)});
+}
+function find(id,spec){const p=data.products.find(x=>x.id===id);const v=p&&p.variants.find(x=>x.spec===spec);return p&&v?{p,v}:null}
+function addItem(id,spec){const c=cart.find(x=>x.id===id&&x.spec===spec);c?c.qty++:cart.push({id,spec,qty:1});cartView()}
+function cartView(){
+ cart=cart.filter(c=>find(c.id,c.spec));
+ const n=cart.reduce((a,c)=>a+c.qty,0);let tot=0,ask=0,w=0,wk=1;
+ $('lines').innerHTML=cart.map((c,i)=>{const {p,v}=find(c.id,c.spec);tot+=(v.myr||0)*c.qty;if(v.myr==null)ask++;if(v.g)w+=v.g*c.qty;else wk=0;
+  return `<div class="line"><div><div class="n">${esc(p.brand)} ${esc(p.name)}</div><div class="s">${esc(v.spec)} · ${rm(v.myr)}${v.g?' · ≈ '+v.g+'g':''}</div></div>
+  <div class="qty"><button type="button" data-q="${i}" data-d="-1" aria-label="减少">−</button><strong>${c.qty}</strong><button type="button" data-q="${i}" data-d="1" aria-label="增加">＋</button></div></div>`}).join('')||'<p class="empty">还没有产品，先到目录把想买的产品加入清单。</p>';
+ $('cnt').textContent=n;
+ const pr=cart.length-ask;$('sum').innerHTML=n?`${pr?`<div class="big"><span>商品合计</span><span>${rm(tot)}</span></div>`:''}${ask?`<div><span>${pr?'另有':'共'} ${ask} 项</span><span>下单时报价</span></div>`:''}<div><span>预计重量${wk?'':'（部分未知）'}</span><span>约 ${(w/1000).toFixed(2)}kg</span></div>${w<1000?`<div><span></span><span>离 1kg 最低运费还差约 ${((1000-w)/1000).toFixed(2)}kg</span></div>`:''}<div><span>运费</span><span>按实际打包重量，WhatsApp 确认</span></div>`:'';
+ $('cartbar').classList.toggle('on',n>0);
+ $('barTxt').textContent=n?`${n} 件${pr?' · '+rm(tot):''}`:'';
+ const name=$('cname').value.trim(),area=$('area').value;
+ const en=EN(),kg=(w/1000).toFixed(2);
+ const items=cart.map((c,i)=>{const {p,v}=find(c.id,c.spec);return en?`${i+1}. ${p.brand} ${p.name} ${v.spec} × ${c.qty} (${v.myr==null?'please quote':rm(v.myr)})`:`${i+1}. ${p.brand} ${p.name} ${v.spec} × ${c.qty}（${v.myr==null?'请报价':rm(v.myr)}）`});
+ const tl=!n?[]:en?[pr?`Subtotal: ${rm(tot)} (excluding shipping)`:'',ask?`${ask} item(s) to quote`:'',`Product weight approx. ${kg}kg`].filter(Boolean):[pr?`商品合计：${rm(tot)}（不含运费）`:'',ask?`${pr?'另有':'共'} ${ask} 项请报价`:'',`产品重量约 ${kg}kg`].filter(Boolean);
+ const msg=(en?[["Hi Hanson, I'd like to order (from the website):"],items.length?[items.join('\n\n')]:[],tl,[`Ship to: ${({'西马':'West Malaysia','东马':'East Malaysia'})[area]||area}`,`Name: ${name}`],['Please let me know the shipping fee and payment method. Thank you!']]
+  :[['Hi Hanson，我想下单（来自网站）：'],items.length?[items.join('\n\n')]:[],tl,[`寄送地区：${area}`,`名字：${name}`],['请告诉我运费和付款方式，谢谢！']]).filter(g=>g.length).map(g=>g.join('\n')).join('\n\n');
+ $('wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+ save();
+}
+let dP=null,dV=0,dN=1;
+function dPaint(){const v=dP.variants[dV];
+ $('dChips').innerHTML=dP.variants.length>1?dP.variants.map((x,i)=>`<button type="button" role="radio" aria-checked="${i===dV}" class="chip${i===dV?' on':''}" data-dv="${i}">${esc(x.spec)}</button>`).join(''):`<span class="chip on solo">${esc(v.spec)}</span>`;
+ $('dPrice').innerHTML=esc(rm(v.myr))+(v.off?` <span class="otag in">-${v.off}%</span>`:'');$('dW').textContent=v.g?`参考重量约 ${v.g}g`:'';$('dQty').textContent=dN;$('dAdd').textContent='加入清单';
+ const im=v.img?v:dP.variants.find(x=>x.img);$('dPic').innerHTML=im?spr(im,'dimg',dP.brand+' '+dP.name)+'<span class="zhint1" aria-hidden="true">⤢</span>':'';$('dPic').dataset.z=im?im.img.join(','):'';$('dPic').title=im?'点图放大':'';}
+function detail(id){
+ const p=data.products.find(x=>x.id===id);if(!p)return;dP=p;dV=sel[p.id]??0;dN=1;
+ $('dBrand').textContent=p.brand;$('dTitle').textContent=p.name;
+ $('dSub').innerHTML=(p.zh&&!EN()?`<p class="dzh">${esc(p.zh)}</p>`:'')+(p.east?'<span class="tag">东马运输受限</span>':'');
+ const sec=[['功效',pt(p,'use'),''],['适合人群',pt(p,'who'),''],['注意事项',pt(p,'care'),' warn']].filter(x=>x[1]);
+ $('dInfo').innerHTML=sec.length?'<div class="dsecs">'+sec.map(([t,x,c])=>`<section class="dsec${c}"><h3>${t}</h3><p class="clamp">${esc(x)}</p><button type="button" class="more" data-more hidden>展开</button></section>`).join('')+'</div>':'';
+ dPaint();$('detail').classList.add('on');$('detail').querySelector('.panel').scrollTop=0;
+ $('dInfo').querySelectorAll('.dsec').forEach(s=>{const p=s.querySelector('p');if(p.scrollHeight>p.clientHeight+2)s.querySelector('.more').hidden=false});
+ $('dClose').focus();
+}
+$('dChips').addEventListener('click',e=>{const b=e.target.closest('[data-dv]');if(b){dV=+b.dataset.dv;dN=1;dPaint()}});
+$('dMinus').onclick=()=>{if(dN>1){dN--;dPaint()}};$('dPlus').onclick=()=>{dN++;dPaint()};
+$('dAdd').onclick=()=>{const sp=dP.variants[dV].spec;for(let i=0;i<dN;i++)addItem(dP.id,sp);$('dAdd').textContent=`已加入 ${dN} 件 ✓`};
+$('dInfo').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;const p=b.previousElementSibling;const o=p.classList.toggle('open');b.textContent=o?'收起':'展开'});
+document.addEventListener('click',e=>{
+ const dd=e.target.closest('[data-det]');if(dd&&dd.tagName!=='BUTTON'&&!e.target.closest('button')){if(dd.dataset.dv!==undefined)sel[dd.dataset.det]=+dd.dataset.dv;detail(dd.dataset.det);return}
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.slide!==undefined){const a=SLIDES[+t.dataset.slide].act;if(a.brand){brand=a.brand;$('brand').value=brand;cat=0;page=1;render();$('catalog').scrollIntoView()}else if(a.cat){brand='';$('brand').value='';cat=cats.findIndex(x=>x[1]===a.cat);page=1;render();$('catalog').scrollIntoView()}else $(a.jump).scrollIntoView()}
+ else if(t.dataset.dot!==undefined)goSlide(+t.dataset.dot);
+ else if(t.dataset.hhg){hhg=t.dataset.hhg;brand='Healthy Haniel';$('brand').value=brand;$('q').value='';cat=0;page=1;render();goCat()}
+ else if(t.dataset.brandjump){hhg='';brand=t.dataset.brandjump;$('brand').value=brand;$('q').value='';cat=0;page=1;render();goCat()}
+ else if(t.dataset.page){page=+t.dataset.page;render();const y=$('chips').getBoundingClientRect().top+scrollY-(document.querySelector('header').offsetHeight+($('tabs').offsetHeight||0)+8);window.scrollTo({top:y,behavior:'instant'})}
+ else if(t.dataset.cat!==undefined){hhg='';if(t.dataset.clearbrand||t.dataset.jump){brand='';$('brand').value='';$('q').value=''}cat=+t.dataset.cat;page=1;render();if(t.dataset.jump)goCat()}
+ else if(t.dataset.fav){const k=favs.indexOf(t.dataset.fav);k<0?favs.push(t.dataset.fav):favs.splice(k,1);save();render()}
+ else if(t.dataset.det){detail(t.dataset.det)}
+ else if(t.dataset.addspec){addItem(t.dataset.addspec,t.dataset.spec);if(t.classList.contains('ta')){t.textContent='✓';setTimeout(()=>{t.textContent='+'},1200)}else t.textContent='已加入 ✓'}
+ else if(t.dataset.add){const p=data.products.find(x=>x.id===t.dataset.add);addItem(p.id,p.variants[sel[p.id]??0].spec);const o=t.textContent;t.textContent=o==='+'?'✓':'已加入 ✓';setTimeout(()=>{t.textContent=o},1200)}
+ else if(t.dataset.q!==undefined){const c=cart[+t.dataset.q];c.qty+=+t.dataset.d;if(c.qty<1)cart.splice(+t.dataset.q,1);cartView()}
+});
+document.addEventListener('change',e=>{const s=e.target.closest('select[data-sel]');if(s){sel[s.dataset.sel]=+s.value;render()}});
+const openCart=()=>{cartView();$('sheet').classList.add('on');$('close').focus()};
+
+// 产品大图：点详情里的图打开，双指/双击放大，拖动，点空白或 × 关闭
+(function(){
+ const Z=$('zoom'),st=$('zst'),im=$('zimg');let sc=1,tx=0,ty=0,pts=new Map(),g=null,moved=false,lastTap=0;
+ const apply=()=>{im.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`};
+ const clamp=()=>{const w=im.offsetWidth,h=im.offsetHeight;if(sc<=1){sc=1;tx=0;ty=0;return}tx=Math.min(0,Math.max(w-w*sc,tx));ty=Math.min(0,Math.max(h-h*sc,ty))};
+ const local=(x,y)=>{const r=im.getBoundingClientRect();return[(x-r.left+0)/1,(y-r.top)/1]};
+ const zoomAt=(ns,cx,cy)=>{const r=im.getBoundingClientRect(),px=cx-r.left,py=cy-r.top,ox=r.left-tx,oy=r.top-ty;ns=Math.min(4,Math.max(1,ns));const k=ns/sc;tx=tx-(px)*(k-1)+0;ty=ty-(py)*(k-1);sc=ns;clamp();apply()};
+ window.openZoom=v=>{const[a,t]=v.split(',').map(Number),pos=`${(t%4)*100/3}% ${Math.floor(t/4)*100/3}%`;im.style.backgroundImage=`url(z/${a}.webp),url(s/${a}.webp)`;im.style.backgroundPosition=`${pos},${pos}`;im.setAttribute('aria-label',$('dTitle').textContent);sc=1;tx=0;ty=0;apply();Z.hidden=false;$('zx').focus()};
+ const close=()=>{Z.hidden=true;pts.clear()};window.closeZoom=close;
+ $('zx').onclick=close;
+ $('dPic').addEventListener('click',()=>{const z=$('dPic').dataset.z;if(z)openZoom(z)});
+ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&!Z.hidden){e.stopImmediatePropagation();close()}},true);
+ st.addEventListener('pointerdown',e=>{st.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);moved=false;
+  if(pts.size===2){const[p,q]=[...pts.values()];g={d:Math.hypot(p[0]-q[0],p[1]-q[1]),s:sc,cx:(p[0]+q[0])/2,cy:(p[1]+q[1])/2}}else g={x:e.clientX,y:e.clientY,tx,ty}});
+ st.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pts.size===2&&g&&g.d){const[p,q]=[...pts.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);moved=true;zoomAt(g.s*d/g.d,(p[0]+q[0])/2,(p[1]+q[1])/2)}
+  else if(pts.size===1&&g&&g.x!==undefined){const dx=e.clientX-g.x,dy=e.clientY-g.y;if(Math.abs(dx)+Math.abs(dy)>6)moved=true;if(sc>1){tx=g.tx+dx;ty=g.ty+dy;clamp();apply()}}});
+ const up=e=>{if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);
+  if(pts.size===1){const[p]=[...pts.values()];g={x:p[0],y:p[1],tx,ty};return}
+  if(pts.size===0){if(!moved){const now=Date.now(),onImg=e.target===im;
+    if(onImg&&now-lastTap<300){zoomAt(sc>1?1:2.5,e.clientX,e.clientY);lastTap=0}
+    else{lastTap=onImg?now:0;if(!onImg&&sc===1)close()}}
+   g=null}};
+ st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+ st.addEventListener('wheel',e=>{if(Z.hidden)return;e.preventDefault();zoomAt(sc*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY)},{passive:false});
+})();
+const closeAll=()=>{if(window.closeZoom)closeZoom();$('sheet').classList.remove('on');$('detail').classList.remove('on')};
+$('openCart').onclick=openCart;$('openCart2').onclick=openCart;$('close').onclick=closeAll;$('dClose').onclick=closeAll;
+$('favBtn').onclick=()=>{cat=cats[cat][1]==='fav'?0:cats.length-1;page=1;render();goCat()};
+for(const id of['sheet','detail'])$(id).addEventListener('click',e=>{if(e.target.id===id)closeAll()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+$('q').addEventListener('input',()=>{page=1;render()});
+$('brand').addEventListener('change',e=>{hhg='';brand=e.target.value;page=1;render()});
+$('cname').addEventListener('input',cartView);$('area').addEventListener('change',cartView);
+fetch('products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{applyFeatured(d);data=d;
+ $('brand').innerHTML='<option value="">全部品牌</option>'+[...new Set(d.products.map(p=>p.brand))].sort((x,y)=>brandRank(x)-brandRank(y)).map(b=>`<option>${esc(b)}</option>`).join('');
+
+ (function(){const m=$('ddm');
+  $('ddCats').innerHTML=cats.map(([t,c],k)=>c==='fav'?'':`<button type="button" class="ddr" data-cat="${k}" data-jump="1" data-clearbrand="1">${t}<i>›</i></button>`).join('');$('ddFav').dataset.cat=cats.findIndex(x=>x[1]==='fav');
+  {const bc={};data.products.forEach(p=>bc[p.brand]=(bc[p.brand]||0)+1);const bl=Object.keys(bc).sort((x,y)=>brandRank(x)-brandRank(y)||bc[y]-bc[x]);$('ddBH').textContent=`‹ 品牌（${bl.length}）`;$('ddBrands').innerHTML=bl.map(b=>`<button type="button" class="ddr" data-brandjump="${esc(b)}">${esc(b)}<small>${bc[b]}</small></button>`).join('')}
+  const view=v=>{m.querySelectorAll('.ddv').forEach(x=>x.hidden=x.dataset.view!==v);m.scrollTop=0};
+  const set=(o,v)=>{if(o)view(v&&v!==''?v:'root');m.hidden=!o;document.querySelectorAll('[data-dd]').forEach(a=>a.setAttribute('aria-expanded',o));if(o){const t=$('tabs'),hb=document.querySelector('header').getBoundingClientRect().bottom,tb=t.offsetParent!==null&&getComputedStyle(t).display!=='none'?t.getBoundingClientRect().bottom:0;m.style.top=Math.max(hb,tb)+'px'}};
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-dd]');if(a){e.preventDefault();const v=a.dataset.dd;set(v?true:m.hidden,v);return}if(m.hidden)return;const sb=e.target.closest('[data-sub]');if(sb){view(sb.dataset.sub);return}if(e.target.closest('[data-back]')){view('root');return}if(e.target.closest('[data-act=cart]')){set(false);openCart();return}if(e.target.closest('#ddm a,#ddm button')||!e.target.closest('#ddm'))set(false)},true);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+  addEventListener('scroll',()=>{if(!m.hidden)set(true)},{passive:true});
+ })();
+ 
+ (function(){const sb=$('sbar');
+  const pos=()=>{const t=$('tabs'),hb=document.querySelector('header').getBoundingClientRect().bottom,tb=getComputedStyle(t).display!=='none'?t.getBoundingClientRect().bottom:0;sb.style.top=Math.max(hb,tb)+'px'};
+  const open=o=>{sb.hidden=!o;$('sBtn').setAttribute('aria-expanded',o);if(o){pos();$('q').focus()}};
+  $('sBtn').onclick=()=>open(sb.hidden);$('sClose').onclick=()=>{if($('q').value){$('q').value='';page=1;render()}open(false)};
+  $('q').addEventListener('input',()=>{if(location.hash!=='#catalog'){hhg='';cat=0;brand='';$('brand').value='';goCat()}});
+  $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('q').blur();if(location.hash!=='#catalog')goCat()}});
+  addEventListener('scroll',()=>{if(!sb.hidden)pos()},{passive:true});
+  document.querySelectorAll('[data-all]').forEach(a=>a.addEventListener('click',()=>{hhg='';cat=0;brand='';$('brand').value='';$('q').value='';page=1;render()}));
+  $('fchips').addEventListener('click',e=>{const b=e.target.closest('[data-clr]');if(!b)return;if(b.dataset.clr==='brand'){brand='';$('brand').value=''}else{$('q').value=''}page=1;render()});
+ })();
+  shelves();railHints();render();cartView();route()})
+ .catch(()=>{$('meta').textContent='产品载入失败，请稍后再试，或直接 WhatsApp +60 14-636 9279。'});
+/* 中英文切换：文字按对照表换成英文，产品名本来就是英文；默认中文，顾客点 EN 才换英文并记住 */
+const I18N={"1,247 款澳洲药房产品，马币价格每周更新": "1,247 Australian pharmacy products, MYR prices updated weekly", "Hanson 会在 WhatsApp 回复运费和付款方式，付款后才去采购。": "Hanson replies on WhatsApp with the shipping fee and payment method, and buys only after you pay.", "Hanson 回复运费和付款方式，确认后付款。": "Hanson replies with the shipping fee and payment method. Pay once you confirm.", "Hanson 在 Sydney 药房现场采购，可提供采购和打包的视频或照片记录。": "Hanson buys in person at Sydney pharmacies and can show you videos or photos of the purchase and packing.", "Healthy Haniel Beauty All-in-One 产品详情": "Healthy Haniel Beauty All-in-One product details", "Healthy Haniel Men's Power Up 产品详情": "Healthy Haniel Men's Power Up product details", "Healthy Haniel 全系列": "Healthy Haniel full range", "SYDNEY 药房": "SYDNEY PHARMACY", "Sydney 药房现场采购 · 空运马来西亚": "Bought in Sydney pharmacies · Air freight to Malaysia", "WhatsApp 下单": "Order on WhatsApp", "WhatsApp 联系 Hanson": "WhatsApp Hanson", "hanson.au｜澳洲代购": "hanson.au | Daigou", "‹ 产品分类": "‹ Categories", "‹ 品牌": "‹ Brands", "上一张": "Previous", "下一张": "Next", "下单": "Order", "下单后由 Hanson 确认库存、运费和付款方式。": "After you order, Hanson confirms stock, shipping fee and payment method.", "下单清单": "Order list", "东马": "East Malaysia", "西马": "West Malaysia", "东马也能寄，参考 RM40/kg；含油等部分商品寄东马受限，下单前会先确认。": "We ship to East Malaysia too, about RM40/kg. Some items, such as oil-based products, are restricted there; we confirm before you order.", "东马能不能寄？": "Can you ship to East Malaysia?", "产品分类": "Categories", "产品大图": "Large product photo", "产品实拍": "Product photo", "产品目录": "Products", "从 Sydney 药房采购到整理打包，让你看见产品从哪里来。": "From the Sydney pharmacy to packing, see where your products come from.", "付款后到 Sydney 药房采购，拍照或录视频记录。": "After payment, Hanson buys at a Sydney pharmacy and records it with photos or video.", "代购流程": "How it works", "价格先写清楚，WhatsApp 确认运费后付款；付款后才去药房采购；采购和打包都拍照或录视频给你看。": "Prices are shown up front; you pay after confirming the shipping fee on WhatsApp; we buy only after payment, with photos or video of the purchase and packing.", "你的名字": "Your name", "全部产品": "All products", "全部品牌": "All brands", "关闭": "Close", "关闭大图": "Close large photo", "关闭搜索": "Close search", "减少": "Decrease", "增加": "Increase", "加入清单": "Add to list", "即将更新": "Coming soon", "参考 7–14 天送到。": "Arrives in about 7–14 days.", "参考重量帮助凑单": "Weights help you fill a parcel", "双指或双击放大 · 点空白处关闭": "Pinch or double-tap to zoom · Tap outside to close", "发送清单后会怎样？": "What happens after I send my list?", "可以，参考 RM40/kg。含油等部分商品寄东马受限制，Hanson 会在付款前先跟你确认。": "Yes, about RM40/kg. Some items, such as oil-based products, are restricted for East Malaysia; Hanson confirms with you before you pay.", "品牌": "Brands", "在 Sydney 药房现场采购，每批都有采购和打包的视频或照片记录。": "Bought in person at Sydney pharmacies, with videos or photos of every purchase and packing.", "多久能收到？": "How long does delivery take?", "寄送地区": "Ship to", "封面": "Cover", "常见问题": "FAQ", "当前位置": "You are here", "怎么付款？": "How do I pay?", "怎么确认是正规采购？": "How do I know the products are genuine pharmacy purchases?", "怕买到假货？": "Worried about fakes?", "怕价格不透明？": "Worried about hidden costs?", "怕寄不到东马？": "Live in East Malaysia?", "想买的产品加进清单，WhatsApp 直接下单": "Add what you want to your list and order on WhatsApp", "我们的做法": "How we work", "我的下单清单": "My order list", "我的收藏": "My favourites", "打包与出货记录": "Packing and shipping records", "打包后空运马来西亚，提供打包记录。": "Packed and air-freighted to Malaysia, with packing records.", "打包寄出": "Packed and shipped", "搜索": "Search", "搜索产品": "Search products", "搜索品牌、产品或规格": "Search brand, product or size", "收藏": "Favourites", "收货": "Delivery", "新的采购视频即将上传": "New buying video coming soon", "最低 1kg；东马参考 RM40/kg，部分商品受限制。按实际重量或体积重量计算，取较大者。": "Minimum 1kg. East Malaysia about RM40/kg; some items are restricted. Charged by actual or volumetric weight, whichever is greater.", "最新一趟采购": "Latest buying trip", "查看清单": "View list", "正在载入产品…": "Loading products…", "每批采购都会补上记录": "Every purchase gets recorded", "浏览全部 1,247 款产品 →": "Browse all 1,247 products →", "澳洲正规药房实拍": "Filmed in Australian pharmacies", "澳洲现场采购 · 马来西亚顾客代购服务": "Bought in Australia · Daigou service for Malaysian customers", "点问题看答案。": "Tap a question to see the answer.", "用 WhatsApp 发送后，Hanson 会确认库存、运费和付款方式，付款后才采购。": "After you send it on WhatsApp, Hanson confirms stock, shipping fee and payment method, and buys only after you pay.", "看全部产品": "See all products", "看全部产品 →": "See all products →", "真实订单": "Real orders", "真实采购与打包记录": "Real buying and packing records", "真实采购记录": "Real buying records", "空运马来西亚参考 7–14 天，实际以当批出货为准。": "Air freight to Malaysia takes about 7–14 days, depending on each shipment.", "第一次代购，最担心的三件事": "First time buying from Australia? Three common worries", "网站不会直接收款": "No payment on the website", "网站不直接收款。WhatsApp 确认运费后，用 HLB 银行转账或 HLB DuitNow 二维码付款，账号和二维码由 Hanson 在 WhatsApp 发给你；付款后才采购。": "The website takes no payment. After confirming the shipping fee on WhatsApp, pay by HLB bank transfer or HLB DuitNow QR. Hanson sends the account and QR code on WhatsApp, and buys only after you pay.", "网站价格已含代购服务费，WhatsApp 确认运费后付款。": "Website prices include the service fee. Pay after confirming the shipping fee on WhatsApp.", "网站标马币价格，已含代购服务费，每周按澳洲药房价格更新；运费按打包重量另计，WhatsApp 确认后才付款。": "Prices are in MYR, include the service fee and are updated weekly from Australian pharmacy prices. Shipping is charged by packed weight; you pay only after confirming on WhatsApp.", "药房现场采购": "Bought in the pharmacy", "菜单：品牌与分类": "Menu: brands and categories", "西马 RM30/kg 起": "West Malaysia from RM30/kg", "西马 RM30/kg 起，最低 1kg；东马参考 RM40/kg。按实际重量或体积重量计算，取较大者，体积大的包裹按尺寸算。网站上的重量只是粗估，最终以打包后称重和量尺寸为准。": "West Malaysia from RM30/kg, minimum 1kg; East Malaysia about RM40/kg. Charged by actual or volumetric weight, whichever is greater, so bulky parcels go by size. Website weights are rough estimates; the final fee is based on the packed weight and size.", "规格": "Size", "规格参考 Chemist Warehouse｜马币价格每周更新，重量为预估，运费另计": "Sizes from Chemist Warehouse | MYR prices updated weekly, weights estimated, shipping extra", "运费付款": "Shipping and payment", "运费怎么算？": "How is shipping charged?", "运费说明": "Shipping info", "选好产品加入下单清单，用 WhatsApp 发给 Hanson。": "Add products to your order list and send it to Hanson on WhatsApp.", "选择规格": "Choose size", "采购产品确认": "Checking the products", "采购后提供真实记录": "Real records after each purchase", "采购流程与运费": "How it works and shipping", "重量是粗估，不含包装，大件另按尺寸算；价格已含代购服务费，不含运费。": "Weights are rough and exclude packaging; bulky items go by size. Prices include the service fee but not shipping.", "门店采购拍照": "Photos from the store", "顾客订单逐批整理": "Customer orders packed batch by batch", "首页": "Home", "马币价格每周更新 · 重量预估 · 运费另计": "MYR prices weekly · Est. weights · Shipping extra", "马币价格，已含代购服务费，不含运费；每周更新，库存以 WhatsApp 确认为准。": "MYR prices include the service fee, not shipping; updated weekly. Stock is confirmed on WhatsApp.", "请询价": "Ask for price", "请报价": "price on request", "鱼油系列": "Fish oil", "美容营养": "Beauty", "维生素": "Vitamins", "日常保健": "Everyday health", "放松与镁": "Sleep & magnesium", "女性保养": "Women's health", "女性": "Women", "查看详情": "Details", "没有找到这个产品，可以直接 WhatsApp 问 Hanson。": "No matching product. You can ask Hanson on WhatsApp.", "← 上一页": "← Previous", "下一页 →": "Next →", "分类": "Category", "搜索结果": "Search results", "澳洲保健品产品目录": "Australian health products", "澳洲保健品牌推荐": "Featured Australian brand", "查看全部 →": "See all →", "滑动看更多": "Swipe for more", "优惠推荐": "On sale", "精选推荐": "Picks", "还没有产品，先到目录把想买的产品加入清单。": "Your list is empty. Add products from the catalog.", "商品合计": "Subtotal", "预计重量": "Est. weight", "预计重量（部分未知）": "Est. weight (some unknown)", "运费": "Shipping", "按实际打包重量，WhatsApp 确认": "By packed weight, confirmed on WhatsApp", "已加入 ✓": "Added ✓", "点图放大": "Tap to zoom", "东马运输受限": "Restricted for East Malaysia", "功效": "What it's for", "适合人群": "Who it's for", "注意事项": "Cautions", "展开": "More", "收起": "Less", "产品载入失败，请稍后再试，或直接 WhatsApp +60 14-636 9279。": "Couldn't load products. Please try again later, or WhatsApp +60 14-636 9279.", "你点了心形收藏的产品，保存在这台手机上。": "Products you marked with the heart, saved on this phone.", "鱼油、磷虾油等产品。含油产品寄东马受限，下单前请先确认。": "Fish oil, krill oil and similar. Oil-based products are restricted for East Malaysia; please check before ordering.", "胶原蛋白、护肤与发甲相关的营养产品。": "Collagen and supplements for skin, hair and nails.", "单一维生素和复合维生素产品。": "Single vitamins and multivitamins.", "日常保健常用产品。": "Everyday health products.", "镁片和放松类产品。": "Magnesium and relaxation products.", "女性常用的营养产品。": "Supplements commonly used by women.", "Bioglan 是澳洲药房常见的保健品牌，产品包括鱼油、超级食物粉和维生素等。": "Bioglan is a health brand common in Australian pharmacies, with fish oil, superfood powders, vitamins and more.", "Blackmores 于 1932 年在澳洲创立，是澳洲历史较久的保健品牌，产品涵盖鱼油、维生素和矿物质等。": "Blackmores was founded in Australia in 1932 and is one of its longest-running health brands, covering fish oil, vitamins, minerals and more.", "Caruso's 是澳洲的天然保健品牌，产品以草本和营养补充品为主。": "Caruso's is an Australian natural health brand focused on herbal and nutritional supplements.", "Cenovis 是澳洲药房常见的维生素品牌，产品以复合维生素和矿物质为主。": "Cenovis is a vitamin brand common in Australian pharmacies, mainly multivitamins and minerals.", "Ethical Nutrients 是澳洲药房常见的营养补充品牌，产品包括益生菌和矿物质等。": "Ethical Nutrients is a supplement brand common in Australian pharmacies, with probiotics, minerals and more.", "GO Healthy 是新西兰的保健品牌，产品种类包括鱼油、维生素和草本补充品。": "GO Healthy is a New Zealand health brand with fish oil, vitamins and herbal supplements.", "Healthy Care 是澳洲药房常见的保健品牌，产品种类多，价格亲民。": "Healthy Care is a health brand common in Australian pharmacies, with a wide range at friendly prices.", "Healthy Haniel 是新西兰保健品牌，产品包括蜂王浆、鱼油和美容营养等。": "Healthy Haniel is a New Zealand health brand with royal jelly, fish oil, beauty supplements and more.", "Life-Space 是澳洲药房常见的益生菌品牌，有成人、儿童和孕期等不同系列。": "Life-Space is a probiotic brand common in Australian pharmacies, with ranges for adults, children and pregnancy.", "Microgenics 是澳洲的营养补充品牌，产品包括镁、胶原蛋白和运动营养等。": "Microgenics is an Australian supplement brand with magnesium, collagen, sports nutrition and more.", "Nature's Own 是澳洲药房常见的保健品牌，产品以维生素和矿物质为主。": "Nature's Own is a health brand common in Australian pharmacies, mainly vitamins and minerals.", "Nature's Way 是澳洲药房常见的保健品牌，产品包括儿童维生素软糖和成人营养补充品。": "Nature's Way is a health brand common in Australian pharmacies, with kids' vitamin gummies and adult supplements.", "Nutra-Life 是新西兰的保健品牌，产品包括维生素、矿物质和美容营养等。": "Nutra-Life is a New Zealand health brand with vitamins, minerals, beauty supplements and more.", "Ostelin 是澳洲药房常见的品牌，产品以维生素 D 和钙为主。": "Ostelin is a brand common in Australian pharmacies, mainly vitamin D and calcium.", "Swisse 于 1969 年在澳洲创立，产品种类很多，包括复合维生素、美容营养和鱼油等。": "Swisse was founded in Australia in 1969 and has a wide range, including multivitamins, beauty supplements and fish oil.", "Thompson's 是澳洲药房常见的保健品牌，产品以草本和营养补充品为主。": "Thompson's is a health brand common in Australian pharmacies, focused on herbal and nutritional supplements.", "Wagner 是澳洲药房常见的保健品牌，产品包括鱼油、关节保养和维生素等。": "Wagner is a health brand common in Australian pharmacies, with fish oil, joint care, vitamins and more.", "hanson.au｜澳洲代购": "Hanson Australian Daigou","询价": "Price on request", "下单时报价": "Quoted when you order", "主推产品标马币价，其他产品下单时报当天价｜重量为预估，运费另计": "Featured products show MYR prices; others are quoted on the day you order | Weights estimated, shipping extra", "主推标价 · 其他下单时报价 · 运费另计": "Featured priced · Others quoted · Shipping extra", "1,247 款澳洲药房产品，主推产品标马币价": "1,247 Australian pharmacy products, featured ones priced in MYR", "主推产品标马币价，已含代购服务费，每周更新；其他产品下单时按当天价格报价。运费按打包重量另计，WhatsApp 确认后才付款。": "Featured products show MYR prices that include the service fee and are updated weekly; other products are quoted at the day's price when you order. Shipping is charged by packed weight; you pay only after confirming on WhatsApp.", "主推产品价格已含代购服务费，不含运费，每周更新；其他产品下单时报当天价，库存以 WhatsApp 确认为准。": "Featured prices include the service fee, not shipping, and are updated weekly. Other products are quoted at the day's price when you order. Stock is confirmed on WhatsApp.", "价格已含代购服务费；询价产品下单时报当天价，WhatsApp 确认运费后付款。": "Prices include the service fee; price-on-request items are quoted at the day's price. Pay after confirming shipping on WhatsApp.", "Hanson 回复运费（询价产品连当天价）和付款方式，确认后付款。": "Hanson replies with the shipping fee (plus the day's price for price-on-request items) and payment method. Pay once you confirm.", "主推产品价格先写清楚，其他产品下单时报当天价；WhatsApp 确认后付款，付款后才去药房采购；采购和打包都拍照或录视频给你看。": "Featured prices are shown up front, other products are quoted at the day's price; you pay after confirming on WhatsApp, we buy only after payment, with photos or video of the purchase and packing.","Healthy Haniel 是澳洲药房有售的保健品牌，产品包括蜂王浆、鱼油和美容营养等。": "Healthy Haniel is a health brand sold in Australian pharmacies, with royal jelly, fish oil, beauty supplements and more.", "主推品牌": "FEATURED BRAND", "Healthy Haniel 是澳洲药房有售的保健品牌，全系列 22 款，包括 Men's Power Up、Beauty All-in-One、鱼油、护肝和蜂王浆等。": "Healthy Haniel is a health brand sold in Australian pharmacies. The full range has 22 products, including Men's Power Up, Beauty All-in-One, fish oil, liver support and royal jelly.", "Sydney 现场采购": "Bought in Sydney", "在 Sydney 药房购买，不是网上转单。": "Bought in person at Sydney pharmacies, not passed through online orders.", "打包有记录": "Packing recorded", "采购和打包都拍照或录视频给你看。": "Photos or video of every purchase and packing.", "价格写清楚": "Clear prices", "网站标马币价，已含代购服务费。": "Prices in MYR, service fee included.", "看 Healthy Haniel 全系列 →": "See all Healthy Haniel →", "按需要选": "Shop by need", "Healthy Haniel 按用途分类": "Healthy Haniel by use", "男士活力": "Men's vitality", "女士美容": "Women's beauty", "鱼油与心脏保养": "Fish oil & heart care", "护肝与日常保健": "Liver & everyday health", "男士日常营养补充，例如 Men's Power Up 和红袋鼠精。": "Everyday supplements for men, such as Men's Power Up and Red Kangaroo Essence.", "胶原蛋白、美容和头发营养产品。": "Collagen, beauty and hair supplements.", "鱼油和辅酶 Q10 产品。": "Fish oil and CoQ10 products.", "护肝、蜂王浆、蜂胶、关节、钙和眼睛保养等日常产品。": "Everyday products for the liver, royal jelly, propolis, joints, calcium and eyes.", "主推": "Featured", "Healthy Haniel 主推产品": "Healthy Haniel featured products", "全系列 22 款，标马币价": "Full range of 22, priced in MYR", "其他澳洲品牌": "Other Australian brands", "Swisse、Blackmores 等，下单时报当天价": "Swisse, Blackmores and more, quoted at the day's price when you order","Healthy Haniel 全系列 22 款，包括 Men's Power Up、Beauty All-in-One、鱼油、护肝和蜂王浆等，Hanson 在澳洲直接采购。": "The full Healthy Haniel range has 22 products, including Men's Power Up, Beauty All-in-One, fish oil, liver support and royal jelly, bought directly in Australia by Hanson.", "澳洲直接采购": "Bought in Australia", "Hanson 在澳洲采购，打包后直接寄马来西亚。": "Hanson buys in Australia and ships the packed parcel straight to Malaysia.", "Healthy Haniel 的产品包括蜂王浆、鱼油和美容营养等，Hanson 在澳洲直接采购。": "Healthy Haniel's range includes royal jelly, fish oil, beauty supplements and more, bought directly in Australia by Hanson.","Healthy Haniel 是悉尼本地品牌，全系列 22 款，包括 Men's Power Up、Beauty All-in-One、鱼油、护肝和蜂王浆等，Hanson 在悉尼直接采购。": "Healthy Haniel is a Sydney brand. The full range has 22 products, including Men's Power Up, Beauty All-in-One, fish oil, liver support and royal jelly, bought directly in Sydney by Hanson.", "Healthy Haniel 是悉尼本地品牌，产品包括蜂王浆、鱼油和美容营养等，Hanson 在悉尼直接采购。": "Healthy Haniel is a Sydney brand with royal jelly, fish oil, beauty supplements and more, bought directly in Sydney by Hanson.","品牌官网表示：产品在澳洲生产，配方不加人工色素、香精、甜味剂和防腐剂。": "The brand's website says its products are made in Australia, with no artificial colours, flavours, sweeteners or preservatives.", "Healthy Haniel 是悉尼本地品牌，品牌官网表示产品在澳洲生产。产品包括蜂王浆、鱼油和美容营养等，Hanson 在悉尼直接采购。": "Healthy Haniel is a Sydney brand; its website says the products are made in Australia. The range includes royal jelly, fish oil, beauty supplements and more, bought directly in Sydney by Hanson.","悉尼本地品牌，全系列 22 款，Hanson 在悉尼直接采购。": "A Sydney brand. Full range of 22, bought directly in Sydney by Hanson.", "悉尼直接采购": "Bought in Sydney", "Sydney 现场采购，采购和打包都有记录。": "Bought in Sydney, with records of every purchase and packing.", "东马也能寄，约 RM40/kg；含油产品受限。": "We ship to East Malaysia, about RM40/kg; oil-based items are restricted.", "主推产品标价，其他下单时报价，运费另计。": "Featured items are priced; others are quoted when you order. Shipping extra.", "加入清单，WhatsApp 发给 Hanson。": "Add to your list and send it on WhatsApp.", "Hanson 回复运费和付款方式。": "Hanson replies with shipping and payment details.", "采购": "Buying", "付款后采购，拍照或录视频。": "Bought after payment, with photos or video.", "空运马来西亚，附打包记录。": "Air freight to Malaysia, packing recorded.", "约 7–14 天送到。": "Arrives in about 7–14 days.", "最低 1kg，东马约 RM40/kg。按实际或体积重量，取较大者。": "Minimum 1kg; East Malaysia about RM40/kg. Actual or volumetric weight, whichever is greater.", "网站重量是粗估，不含包装。": "Website weights are rough and exclude packaging.", "可以，约 RM40/kg。含油等部分商品受限，付款前会先确认。": "Yes, about RM40/kg. Some items such as oil-based products are restricted; we confirm before you pay.", "WhatsApp 确认运费后，用 HLB 银行转账或 HLB DuitNow 二维码付款。账号和二维码在 WhatsApp 发给你，付款后才采购。": "After confirming shipping on WhatsApp, pay by HLB bank transfer or HLB DuitNow QR. The account and QR are sent on WhatsApp, and we buy only after payment.", "西马 RM30/kg 起，最低 1kg；东马约 RM40/kg。按实际重量或体积重量，取较大者，以打包后为准。": "West Malaysia from RM30/kg, minimum 1kg; East Malaysia about RM40/kg. Actual or volumetric weight, whichever is greater, measured after packing.","1,247 款澳洲药房产品": "1,247 Australian pharmacy products", "Hanson 回复运费，用 HLB 转账或 DuitNow 二维码付款。": "Hanson replies with shipping; pay by HLB transfer or DuitNow QR.", "主推产品": "Featured products", "标马币价": "Priced in MYR","推荐澳洲本地保健品": "Recommended Australian local supplements", "Healthy Haniel 是悉尼本地品牌，男士、美容、鱼油和日常保健都有，Hanson 在悉尼直接采购。": "Healthy Haniel is a Sydney brand with products for men, beauty, fish oil and everyday health, bought directly in Sydney by Hanson.", "推荐": "Pick", "Sydney 现场采购，采购和打包都拍下来给你看。": "Bought in Sydney, and every purchase and packing is filmed for you.","悉尼本地保健品牌，品牌表示已经营十多年，产品全部在澳洲生产。": "A Sydney health brand. The brand says it has been operating for more than ten years, and its products are all made in Australia.", "据官网介绍，配方参考传统用法和现代研究，从挑选原料到生产每一步都把关，不加人工色素、香精、甜味剂和防腐剂。": "According to its website, formulas draw on traditional use and current research, every step from choosing ingredients to production is checked, and there are no artificial colours, flavours, sweeteners or preservatives.", "产品分 Premium 和 Classic 两个系列，共 22 款，Hanson 在悉尼直接采购。": "The range has a Premium and a Classic series, 22 products in all, bought directly in Sydney by Hanson.","Healthy Haniel 是源自悉尼的本土保健品牌，经营超过十年，坚持全部产品在澳洲生产。": "Healthy Haniel is a health brand founded in Sydney. For more than ten years, it has made all of its products in Australia.", "品牌以传统用法结合现代研究研发配方，从原料挑选到生产流程层层把关；产品不添加人工色素、香精、甜味剂及防腐剂，并尽量减少黏合剂与填充剂。": "Its formulas are developed from traditional use and current research, with checks at every stage from ingredient selection to production. Products contain no artificial colours, flavours, sweeteners or preservatives, and keep binders and fillers to a minimum.", "Premium 系列": "Premium series", "Classic 系列": "Classic series", "Beauty All-in-One、Hair Growth Support、OPCs Max、Liver Support、Joint Care、Sugar Balance、Wild Dark Propolis 等": "Beauty All-in-One, Hair Growth Support, OPCs Max, Liver Support, Joint Care, Sugar Balance, Wild Dark Propolis and more", "鱼油、蜂王浆、红袋鼠精、Liver Tonic、蜂胶等经典产品": "Classic products such as fish oil, royal jelly, Red Kangaroo Essence, Liver Tonic and propolis", "全系列共 22 款，由 Hanson 在悉尼直接采购，打包后空运马来西亚。": "The full range of 22 products is bought directly in Sydney by Hanson and air-freighted to Malaysia after packing.","Healthy Haniel 是悉尼本地保健品牌，经营超过十年，全部产品在澳洲生产，不加人工色素、香精、甜味剂和防腐剂。Hanson 在悉尼直接采购。": "Healthy Haniel is a Sydney health brand, running for more than ten years, with all products made in Australia and no artificial colours, flavours, sweeteners or preservatives. Bought directly in Sydney by Hanson.","是不是正品？": "Are the products genuine?", "全部由 Hanson 在悉尼现场采购，采购和打包都有实拍记录，见上方视频。": "Everything is bought in person in Sydney by Hanson, with real videos of buying and packing (see above).", "价格怎么算？": "How are prices set?", "推荐产品标马币价，已含代购服务费；其他产品下单时报当天价。运费另计。": "Recommended products show MYR prices with the service fee included; other products are quoted at the day's price when you order. Shipping is extra.", "可以。含油等部分商品寄东马受限，付款前会先确认。": "Yes. Some items, such as oil-based products, are restricted for East Malaysia; we confirm before you pay.","询价*": "Price on request*", "*询价产品价格随 Chemist Warehouse 活动变动，下单时报当天价": "*Prices for price-on-request items change with Chemist Warehouse promotions and are quoted on the day you order","运费：西马 RM30/kg 起，最低 1kg；东马约 RM40/kg。": "Shipping: West Malaysia from RM30/kg, minimum 1kg; East Malaysia about RM40/kg.","运费：西马 RM30/kg 起，最低 1kg；东马约 RM40/kg。箱子太大会按箱子尺寸计算。": "Shipping: West Malaysia from RM30/kg, minimum 1kg; East Malaysia about RM40/kg. Large boxes are charged by box size.", "西马 RM30/kg 起，最低 1kg；东马约 RM40/kg。按实际重量或箱子尺寸算出的体积重量，取较大者；箱子太大会按箱子计算，以打包后为准。": "West Malaysia from RM30/kg, minimum 1kg; East Malaysia about RM40/kg. We charge the higher of actual weight or volumetric weight from the box size, so large boxes are charged by size. The final fee is set after packing."},I18P=[["^(\\d[\\d,]*) 款澳洲药房产品。Healthy Haniel 标马币价；\\*询价产品价格随 Chemist Warehouse 活动变动，下单时报当天价。$", "$1 Australian pharmacy products. Healthy Haniel is priced in MYR; *prices for price-on-request items change with Chemist Warehouse promotions and are quoted on the day you order."],["^(\\d+) 款$", "$1 products"],["^共 (\\d[\\d,]*) 款产品$", "$1 products"], ["^(\\d[\\d,]*) 款澳洲药房产品。主推产品标马币价，其他产品下单时报当天价。$", "$1 Australian pharmacy products. Featured products show MYR prices; others are quoted at the day's price when you order."], ["^共 1 项$", "1 item"], ["^共 (\\d+) 项$", "$1 items"], ["^1 件$", "1 item"], ["^(\\d+) 件$", "$1 items"],["^共 (\\d[\\d,]*) 款产品 · 价格更新于 (.+)$", "$1 products · prices updated $2"], ["^(\\d[\\d,]*) 款澳洲药房产品，马币价按 Chemist Warehouse (.+) 现价换算。$", "$1 Australian pharmacy products, MYR prices converted from Chemist Warehouse prices on $2."], ["^搜索：(.*) ×$", "Search: $1 ×"], ["^‹ 品牌（(\\d+)）$", "‹ Brands ($1)"], ["^另有 1 项$", "1 more item"], ["^另有 (\\d+) 项$", "$1 more items"], ["^约 ([\\d.]+)kg$", "about $1kg"], ["^离 1kg 最低运费还差约 ([\\d.]+)kg$", "$1kg more to reach the 1kg minimum"], ["^1 件 · (.+)$", "1 item · $1"], ["^(\\d+) 件 · (.+)$", "$1 items · $2"], ["^参考重量约 (\\d+)g$", "Est. weight about $1g"], ["^已加入 (\\d+) 件 ✓$", "Added $1 ✓"], ["^第 (\\d+) 张$", "Slide $1"], ["^(.+) 是澳洲药房常见的保健品牌。$", "$1 is a health brand common in Australian pharmacies."]].map(([a,b])=>[new RegExp(a),b]);
+let LANG=(()=>{try{const s=localStorage.getItem('hanson-lang');if(s==='zh'||s==='en')return s}catch(e){}return 'zh'})();
+function EN(){return LANG==='en'}
+function trS(s){const t=s.trim();if(!t||!/[\u3400-\u9fff]/.test(t))return null;let e=I18N[t];if(e==null)for(const [r,b] of I18P)if(r.test(t)){e=t.replace(r,b);break}if(e==null)return null;const i=s.indexOf(t);return s.slice(0,i)+e+s.slice(i+t.length)}
+const I18A=['aria-label','placeholder','title','alt'];
+function trNode(n){
+ if(n.nodeType===3){const p=n.parentNode;if(!p||p.nodeName==='SCRIPT'||p.nodeName==='STYLE')return;
+  if(EN()){if(n.__en!=null&&n.nodeValue===n.__en)return;const e=trS(n.nodeValue);if(e!=null){n.__zh=n.nodeValue;n.__en=e;n.nodeValue=e}else n.__en=null}
+  else{if(n.__en!=null&&n.nodeValue===n.__en)n.nodeValue=n.__zh;n.__en=null}return}
+ if(n.nodeType!==1||n.nodeName==='SCRIPT'||n.nodeName==='STYLE')return;
+ for(const a of I18A){if(!n.hasAttribute(a))continue;const v=n.getAttribute(a);const m=n.__ia||(n.__ia={}),r=m[a];
+  if(EN()){if(r&&v===r.en)continue;const e=trS(v);if(e!=null){m[a]={zh:v,en:e};n.setAttribute(a,e)}}
+  else if(r){if(v===r.en)n.setAttribute(a,r.zh);delete m[a]}}
+ for(const c of n.childNodes)trNode(c)}
+new MutationObserver(ms=>{for(const m of ms){if(m.type==='childList')m.addedNodes.forEach(trNode);else trNode(m.target)}}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:I18A});
+let ENP=null;
+function loadEn(){if(!loadEn.p)loadEn.p=fetch('en.json').then(r=>r.json()).then(j=>{ENP=j;if(data.products.length)render();if(dP&&$('detail').classList.contains('on'))detail(dP.id)}).catch(()=>{loadEn.p=null});return loadEn.p}
+function pt(p,k){if(EN()&&ENP&&ENP.p){const i=(ENP.p[p.id]||[])[{use:0,who:1,care:2}[k]];if(i!=null&&i>=0)return ENP.s[i]}return p[k]}
+function setLang(l,save){LANG=l==='en'?'en':'zh';if(save)try{localStorage.setItem('hanson-lang',LANG)}catch(e){}
+ document.documentElement.lang=EN()?'en':'zh-CN';document.title=EN()?'Hanson Australian Daigou':'hanson.au｜澳洲代购';
+ $('langBtn').textContent=EN()?'中':'EN';$('ddLang').textContent=EN()?'中文':'English';
+ if(EN())loadEn();
+ trNode(document.body);
+ if(data.products.length){render();cartView()}
+ if(dP&&$('detail').classList.contains('on'))detail(dP.id);}
+$('langBtn').onclick=()=>setLang(EN()?'zh':'en',1);
+$('ddLang').onclick=()=>setLang(EN()?'zh':'en',1);
+setLang(LANG,0);
+
+}
+</script>
+</body>
+</html>
