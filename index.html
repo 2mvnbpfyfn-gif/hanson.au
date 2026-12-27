@@ -808,6 +808,9 @@ footer b{color:#111!important}
 <script>
 {
 const WA='60146369279',PAGE=12;
+/* 访客数据：只记次数（打开产品、加入清单、WhatsApp 下单），不记任何个人资料 */
+const track=(t,id)=>{try{if(location.hostname.indexOf('claude')>=0)return;navigator.sendBeacon('/api/e',JSON.stringify({t,id:id||''}))}catch(e){}};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(!a)return;track(a.id==='wa'?'wa':'chat')},true);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rm=n=>n==null?'询价*':'RM '+Number(n).toFixed(2);
@@ -1007,7 +1010,7 @@ function railHints(){
   io&&io.observe(w)});
 }
 function find(id,spec){const p=data.products.find(x=>x.id===id);const v=p&&p.variants.find(x=>x.spec===spec);return p&&v?{p,v}:null}
-function addItem(id,spec){const c=cart.find(x=>x.id===id&&x.spec===spec);c?c.qty++:cart.push({id,spec,qty:1});cartView()}
+function addItem(id,spec){track('add',id);const c=cart.find(x=>x.id===id&&x.spec===spec);c?c.qty++:cart.push({id,spec,qty:1});cartView()}
 function cartView(){
  cart=cart.filter(c=>find(c.id,c.spec));
  const n=cart.reduce((a,c)=>a+c.qty,0);let tot=0,ask=0,w=0,wk=1;
@@ -1033,7 +1036,7 @@ function dPaint(){const v=dP.variants[dV];
  $('dPrice').innerHTML=esc(rm(v.myr))+(v.off?` <span class="otag in">-${v.off}%</span>`:'');$('dW').textContent=v.g?`参考重量约 ${v.g}g`:'';$('dQty').textContent=dN;$('dAdd').textContent='加入清单';
  const im=v.img?v:dP.variants.find(x=>x.img);$('dPic').innerHTML=im?spr(im,'dimg',dP.brand+' '+dP.name)+'<span class="zhint1" aria-hidden="true">⤢</span>':'';$('dPic').dataset.z=im?im.img.join(','):'';$('dPic').title=im?'点图放大':'';}
 function detail(id){
- const p=data.products.find(x=>x.id===id);if(!p)return;dP=p;dV=sel[p.id]??0;dN=1;
+ const p=data.products.find(x=>x.id===id);if(!p)return;track('open',p.id);dP=p;dV=sel[p.id]??0;dN=1;
  $('dBrand').textContent=p.brand;$('dTitle').textContent=p.name;
  $('dSub').innerHTML=(p.zh&&!EN()?`<p class="dzh">${esc(p.zh)}</p>`:'')+(p.east?'<span class="tag">东马运输受限</span>':'');
  const sec=[['功效',pt(p,'use'),''],['适合人群',pt(p,'who'),''],['注意事项',pt(p,'care'),' warn']].filter(x=>x[1]);
